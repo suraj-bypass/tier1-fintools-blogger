@@ -1,0 +1,43 @@
+FINTOOLS HUB — BLOGGER SETTINGS PASTE KIT
+=============================================
+Replace YOUR-BLOG with your real Blogspot subdomain everywhere below.
+
+1) CUSTOM ROBOTS.TXT  (Blogger: Settings > Crawlers and indexing > Custom robots.txt > Enable)
+-----------------------------------------------------------------------------------------------
+User-agent: *
+Allow: /
+Disallow: /search?q=*
+Disallow: /search/label/*?updated-max=*
+
+Sitemap: https://YOUR-BLOG.blogspot.com/sitemap.xml
+
+2) CUSTOM ROBOTS HEADER TAGS  (Blogger: Settings > Crawlers and indexing > Custom robots header tags > Enable)
+-----------------------------------------------------------------------------------------------------------------
+- Homepage: all, noodp
+- Archive and search pages: noindex, nofollow
+- Default for posts and pages: all, noodp
+
+3) SITEMAP URL — submit in Google Search Console:
+-------------------------------------------------
+https://YOUR-BLOG.blogspot.com/sitemap.xml
+Also submit: https://YOUR-BLOG.blogspot.com/sitemap-pages.xml
+
+4) CUSTOM HEADER / META TAGS  (Blogger: Theme > Customise > Advanced > Add CSS is NOT for this —
+   paste in Theme > Edit HTML, inside <head>, after <b:include data='blog' name='all-head-content'/>)
+--------------------------------------------------------------------------------------------------------------------------------
+<meta name="description" content="Free US, UK, Canada and Australia money calculators: freelance rates, mortgages, subscriptions, compound interest and creator income. No sign-up, private in-browser calculations."/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="FinTools Hub"/>
+<meta property="og:title" content="FinTools Hub — Free Money Calculators for the US, UK, Canada & Australia"/>
+<meta property="og:description" content="Freelance rate, mortgage, subscription, compound interest and creator RPM calculators. Instant, free, no sign-up."/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="FinTools Hub — Free Money Calculators"/>
+<meta name="twitter:description" content="Freelance rate, mortgage, subscription, compound interest and creator RPM calculators. Instant, free, no sign-up."/>
+<link rel="canonical" href="https://YOUR-BLOG.blogspot.com/"/>
+
+5) GOOGLE SEARCH CONSOLE — DAY-1 CHECKLIST
+--------------------------------------------
+- Add property https://YOUR-BLOG.blogspot.com/ and verify (Blogger does this automatically for the owner account).
+- Submit both sitemaps above.
+- Use URL Inspection to request indexing for the 5 tool posts (one by one).
+- Check Coverage after 48 hours; fix any "Discovered — currently not indexed" by adding internal links from the homepage Related Tools section (already built in).

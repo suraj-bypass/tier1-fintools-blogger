@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:defaultwidgetversion='2' b:layoutsversion='3' expr:dir='data:blog.languageDirection' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+<meta charset='utf-8'/>
+<meta content='width=device-width, initial-scale=1' name='viewport'/>
+<title><data:blog.pageTitle/></title>
+<b:include data='blog' name='all-head-content'/>
+<meta content='#2563EB' name='theme-color'/>
+<meta content='Free US, UK, Canada and Australia money calculators: freelance rates, mortgages, subscriptions, compound interest and creator income. No sign-up, private in-browser calculations.' name='description'/>
+<b:skin><![CDATA[
+/* FinTools Hub - Tier-1 high-CPM Blogger theme. Palette: #F8FAFC bg, #0F172A text, #2563EB accent. System fonts only, no external libraries. */
+:root{--bg:#F8FAFC;--ink:#0F172A;--muted:#475569;--line:#E2E8F0;--card:#FFFFFF;--accent:#2563EB;--accent-dark:#1D4ED8;--accent-soft:#EFF6FF;--radius:14px;--shadow:0 2px 10px rgba(15,23,42,.06),0 10px 30px rgba(15,23,42,.04)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%;height:auto}
+.wrap{max-width:1140px;margin:0 auto;padding:0 18px}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:99;border-radius:0 0 10px 0}
+.skip-link:focus{left:0}
+#navbar-iframe{display:none!important}
+.site-header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 2px 12px rgba(15,23,42,.06)}
+.header-in{display:flex;align-items:center;gap:16px;min-height:64px;padding-top:8px;padding-bottom:8px}
+.brand{display:flex;align-items:center;gap:11px;color:var(--ink);font-weight:800;font-size:21px;letter-spacing:-.02em;white-space:nowrap}
+.brand:hover{text-decoration:none}
+.brand-mark{width:38px;height:38px;border-radius:10px;flex:0 0 38px;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:900}
+.brand small{display:block;font-size:11px;font-weight:600;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{display:block;color:var(--ink);font-size:15px;font-weight:600;padding:9px 13px;border-radius:9px;min-height:44px;line-height:26px}
+.main-nav a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.nav-toggle{display:none;margin-left:auto;background:var(--accent-soft);color:var(--ink);border:1px solid var(--line);border-radius:9px;min-width:46px;min-height:46px;font-size:20px;cursor:pointer}
+.ad-slot{background:#F1F5F9;border:1px dashed #CBD5E1;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#94A3B8;font-size:13px;text-align:center;padding:8px;overflow:hidden}
+.ad-slot-top{min-height:90px;margin:14px auto 0;max-width:1140px}
+.ad-slot-in-tool{min-height:250px;margin:18px 0}
+.ad-slot-below-result{min-height:250px;margin:18px 0}
+.ad-slot-sidebar{min-height:600px;position:sticky;top:84px}
+.ad-slot-social{min-height:90px;margin:20px auto;max-width:1140px}
+.hero{background:linear-gradient(135deg,#0F172A 0%,#1E3A8A 70%,#2563EB 130%);color:#fff;padding:52px 0 46px}
+.hero h1{margin:0 0 12px;font-size:clamp(28px,4.6vw,44px);line-height:1.15;letter-spacing:-.025em;max-width:760px}
+.hero h1 .hl{color:#93C5FD}
+.hero p{margin:0 0 22px;color:#CBD5E1;font-size:18px;max-width:680px}
+.hero-search{display:flex;gap:10px;max-width:560px;margin-bottom:20px}
+.hero-search input{flex:1;min-height:52px;padding:12px 16px;font-size:16px;border:1px solid #CBD5E1;border-radius:10px;font-family:inherit}
+.hero-search input:focus{outline:3px solid rgba(37,99,235,.35);border-color:var(--accent)}
+.cat-tabs{display:flex;gap:10px;flex-wrap:wrap}
+.cat-tabs a,.cat-tabs button{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);color:#fff;padding:10px 16px;border-radius:999px;font-size:15px;font-weight:600;min-height:44px;line-height:24px;cursor:pointer;font-family:inherit}
+.cat-tabs a:hover,.cat-tabs button:hover,.cat-tabs button.active{background:var(--accent);border-color:var(--accent);text-decoration:none}
+.cat-tabs button.active{background:#fff;color:var(--ink);border-color:#fff}
+.hero-trust{display:flex;gap:22px;flex-wrap:wrap;color:#CBD5E1;font-size:14px;font-weight:600;margin-top:20px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:30px;padding-top:30px;padding-bottom:44px;align-items:start}
+.sidebar .widget{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin:0 0 20px;box-shadow:var(--shadow)}
+.sidebar .widget>h2{margin:0 0 14px;font-size:16px;color:var(--ink);text-transform:uppercase;letter-spacing:.06em}
+.sidebar ul{list-style:none;margin:0;padding:0}
+.sidebar li{padding:7px 0;border-bottom:1px solid #EEF2F7}
+.sidebar li:last-child{border-bottom:0}
+.sidebar input[type="text"],.sidebar input[type="email"],.sidebar textarea{width:100%;min-height:46px;padding:10px 12px;font-size:16px;border:1px solid #CBD5E1;border-radius:9px;margin-bottom:10px;font-family:inherit}
+.sidebar input[type="submit"],.sidebar button{background:var(--accent);color:#fff;border:0;border-radius:9px;min-height:46px;padding:10px 18px;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
+.sidebar input[type="submit"]:hover,.sidebar button:hover{background:var(--accent-dark)}
+.posts-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.post-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.post-card:hover{border-color:#BFDBFE}
+.post-labels{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}
+.post-labels a{background:var(--accent-soft);color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+.post-labels a:hover{background:var(--accent);color:#fff;text-decoration:none}
+.post-card h2{margin:0 0 10px;font-size:21px;line-height:1.3;letter-spacing:-.015em}
+.post-card h2 a{color:var(--ink)}
+.post-card h2 a:hover{color:var(--accent);text-decoration:none}
+.post-snippet{color:var(--muted);font-size:15.5px;margin:0 0 16px;flex:1}
+.post-meta{color:#94A3B8;font-size:13.5px;font-weight:600;margin-bottom:14px}
+.read-more{display:inline-block;background:var(--accent);color:#fff;font-weight:700;font-size:15px;padding:11px 18px;border-radius:10px;min-height:46px;line-height:24px;align-self:flex-start}
+.read-more:hover{background:var(--accent-dark);text-decoration:none}
+.post-full{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(22px,4vw,42px);box-shadow:var(--shadow)}
+.post-full h1{margin:0 0 12px;font-size:clamp(26px,4vw,38px);line-height:1.2;color:var(--ink);letter-spacing:-.025em}
+.post-body{font-size:17px;line-height:1.75;overflow-wrap:break-word}
+.post-body h2{color:var(--ink);font-size:24px;margin:34px 0 12px}
+.post-body h3{color:var(--ink);font-size:20px;margin:26px 0 10px}
+.post-body p{margin:0 0 18px}
+.post-body ul,.post-body ol{margin:0 0 18px;padding-left:24px}
+.post-body li{margin-bottom:7px}
+.post-body table{width:100%;border-collapse:collapse;margin:0 0 20px;font-size:15.5px}
+.post-body th,.post-body td{border:1px solid var(--line);padding:10px 12px;text-align:left}
+.post-body th{background:var(--accent-soft);color:var(--ink)}
+.post-footer{margin-top:30px;padding-top:20px;border-top:1px solid var(--line)}
+.disclaimer{background:#FFFBEB;border:1px solid #FDE68A;border-radius:10px;padding:14px 16px;font-size:14.5px;color:#78350F;margin-top:22px}
+.related-tools{margin-top:34px;padding-top:24px;border-top:1px solid var(--line)}
+.related-tools h2{font-size:22px;margin:0 0 6px}
+.related-tools p{color:var(--muted);margin:0 0 16px}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.related-grid a{display:block;background:var(--accent-soft);border:1px solid #BFDBFE;border-radius:12px;padding:16px;color:var(--ink);font-weight:700;font-size:15.5px;line-height:1.4}
+.related-grid a:hover{background:var(--accent);color:#fff;text-decoration:none;border-color:var(--accent)}
+.related-grid a span{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:6px}
+.related-grid a:hover span{color:#DBEAFE}
+.blog-pager{display:flex;gap:12px;justify-content:space-between;margin-top:28px;flex-wrap:wrap}
+.blog-pager a{background:var(--card);border:1px solid var(--line);border-radius:10px;color:var(--ink);font-weight:700;font-size:15px;padding:12px 18px;min-height:48px;line-height:24px;box-shadow:var(--shadow)}
+.blog-pager a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+.site-footer{background:var(--ink);color:#CBD5E1;margin-top:10px}
+.footer-in{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px;padding-top:40px;padding-bottom:28px}
+.site-footer h3{color:#fff;font-size:15px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 14px}
+.site-footer a{color:#E2E8F0}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{padding:5px 0}
+.footer-brand{font-size:20px;font-weight:800;color:#fff;margin-bottom:8px}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding:16px 0 22px;font-size:14px;color:#94A3B8}
+@media (max-width:920px){.layout{grid-template-columns:1fr}.sidebar{order:2}.footer-in{grid-template-columns:1fr}.ad-slot-sidebar{position:static;min-height:250px}}
+@media (max-width:720px){body{font-size:16px}.nav-toggle{display:block}.main-nav{display:none;width:100%}.main-nav.open{display:block}.header-in{flex-wrap:wrap}.main-nav ul{flex-direction:column;padding-bottom:10px}.hero{padding:38px 0 34px}.posts-grid{grid-template-columns:1fr}.hero-search{flex-direction:column}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.site-header,.sidebar,.site-footer,.hero,.blog-pager,.ad-slot{display:none}.layout{grid-template-columns:1fr}}
+]]></b:skin>
+</head>
+<body>
+<a class='skip-link' href='#main-content'>Skip to content</a>
+<header class='site-header'>
+  <div class='wrap header-in'>
+    <b:section class='header-brand' id='header' maxwidgets='1' showaddelement='no'>
+      <b:widget id='Header1' locked='true' title='FinTools Hub' type='Header' version='2'>
+        <b:includable id='main'>
+          <a class='brand' expr:href='data:blog.homepageUrl'>
+            <span class='brand-mark'>$</span>
+            <span><data:title/><small>Free money tools</small></span>
+          </a>
+        </b:includable>
+      </b:widget>
+    </b:section>
+    <button aria-controls='main-nav' aria-expanded='false' aria-label='Menu' class='nav-toggle' id='nav-toggle' type='button'>&#9776;</button>
+    <nav class='main-nav' id='main-nav'>
+      <b:section class='nav-pages' id='nav' maxwidgets='1' showaddelement='no'>
+        <b:widget id='PageList1' locked='true' title='Pages' type='PageList' version='2'/>
+      </b:section>
+    </nav>
+  </div>
+</header>
+<!-- ADSTERRA_SLOT_1_TOP_BANNER_728x90_320x50 -->
+<div class='ad-slot ad-slot-top wrap' data-slot='ADSTERRA_SLOT_1_TOP_BANNER_728x90_320x50'>Paste your Adsterra 728x90 (desktop) / 320x50 (mobile) banner code inside this div.</div>
+<b:if cond='data:blog.url == data:blog.homepageUrl'>
+<section class='hero'>
+  <div class='wrap'>
+    <h1>Free money calculators for the <span class='hl'>US, UK, Canada &amp; Australia</span></h1>
+    <p>Work out your freelance rate, mortgage payment, subscription waste, compound growth and creator income in seconds. No sign-up, and your numbers never leave your browser.</p>
+    <div class='hero-search'>
+      <input aria-label='Search tools' id='tool-search' placeholder='Search calculators, e.g. mortgage, freelance, RPM...' type='text'/>
+    </div>
+    <div class='cat-tabs' id='cat-tabs'>
+      <button class='active' data-cat='all' type='button'>All tools</button>
+      <button data-cat='freelance' type='button'>Freelance</button>
+      <button data-cat='loans' type='button'>Loans &amp; Mortgages</button>
+      <button data-cat='saving' type='button'>Saving &amp; Investing</button>
+      <button data-cat='creator' type='button'>Creator Income</button>
+    </div>
+    <div class='hero-trust'><span>No sign-up</span><span>100% private, in-browser</span><span>Formula with every result</span></div>
+  </div>
+</section>
+</b:if>
+<main class='wrap layout' id='main-content'>
+  <b:section class='main' id='main' showaddelement='yes'>
+    <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2'>
+      <b:includable id='main' var='top'>
+        <b:if cond='data:blog.pageType == "error_page"'>
+          <article class='post-full'>
+            <h1>Page not found</h1>
+            <div class='post-body'><p>That page does not exist. Try the <a expr:href='data:blog.homepageUrl'>homepage</a> or search for a calculator.</p></div>
+          </article>
+        <b:else/>
+          <div class='posts'>
+            <b:class cond='data:blog.pageType == "index" or data:blog.pageType == "archive" or data:blog.pageType == "label"' name='posts-grid'/>
+            <b:loop values='data:posts' var='post'>
+              <b:include data='post' name='post'/>
+            </b:loop>
+          </div>
+          <b:include name='nextprev'/>
+        </b:if>
+      </b:includable>
+      <b:includable id='post' var='post'>
+        <b:if cond='data:blog.pageType == "index" or data:blog.pageType == "archive" or data:blog.pageType == "label"'>
+          <article class='post-card'>
+            <b:if cond='data:post.labels'>
+              <div class='post-labels'>
+                <b:loop values='data:post.labels' var='label'>
+                  <a expr:href='data:label.url'><data:label.name/></a>
+                </b:loop>
+              </div>
+            </b:if>
+            <h2><a expr:href='data:post.url'><data:post.title/></a></h2>
+            <p class='post-snippet'><data:post.snippet/></p>
+            <div class='post-meta'><data:post.dateHeader/></div>
+            <a class='read-more' expr:href='data:post.url'>Open calculator &#8594;</a>
+          </article>
+        <b:else/>
+          <article class='post-full'>
+            <b:if cond='data:post.labels'>
+              <div class='post-labels'>
+                <b:loop values='data:post.labels' var='label'>
+                  <a expr:href='data:label.url'><data:label.name/></a>
+                </b:loop>
+              </div>
+            </b:if>
+            <h1><data:post.title/></h1>
+            <div class='post-meta'>Updated <data:post.dateHeader/> &#183; FinTools Hub</div>
+            <!-- ADSTERRA_SLOT_2_IN_TOOL_300x250 -->
+            <div class='ad-slot ad-slot-in-tool' data-slot='ADSTERRA_SLOT_2_IN_TOOL_300x250'>Paste your Adsterra 300x250 code inside this div.</div>
+            <div class='post-body'><data:post.body/></div>
+            <!-- ADSTERRA_SLOT_3_BELOW_RESULT_NATIVE -->
+            <div class='ad-slot ad-slot-below-result' data-slot='ADSTERRA_SLOT_3_BELOW_RESULT_NATIVE'>Paste your Adsterra native ads code inside this div.</div>
+            <section class='related-tools'>
+              <h2>Related tools you may also need</h2>
+              <p>Keep exploring — most readers use two or three of these together.</p>
+              <div class='related-grid'>
+                <a href='/2026/12/us-freelance-rate-calculator.html'>US Freelance Rate Calculator<span>Hourly, day and project rates after US self-employment tax.</span></a>
+                <a href='/2026/12/loan-mortgage-payment-calculator.html'>Loan &amp; Mortgage Payment Calculator<span>Monthly payment, total interest and payoff breakdown.</span></a>
+                <a href='/2026/12/subscription-cost-auditor.html'>Subscription Cost Auditor<span>Add up every SaaS and streaming bill — annual and 5-year cost.</span></a>
+                <a href='/2026/12/compound-interest-wealth-calculator.html'>Compound Interest Wealth Calculator<span>See your savings grow year by year, with inflation adjustment.</span></a>
+                <a href='/2026/12/creator-rpm-income-estimator.html'>Creator RPM Income Estimator<span>YouTube, blog and TikTok earnings by niche and Tier-1 traffic.</span></a>
+              </div>
+            </section>
+            <div class='post-footer'>
+              <div class='disclaimer'>Estimates for general information only — not tax, legal, or financial advice. Verify figures with official sources or a qualified professional before filing, paying, or signing anything.</div>
+            </div>
+          </article>
+        </b:if>
+      </b:includable>
+      <b:includable id='nextprev'>
+        <nav class='blog-pager'>
+          <b:if cond='data:newerPageUrl'><a expr:href='data:newerPageUrl'>&#8592; Newer tools</a></b:if>
+          <a expr:href='data:blog.homepageUrl'>All calculators</a>
+          <b:if cond='data:olderPageUrl'><a expr:href='data:olderPageUrl'>Older tools &#8594;</a></b:if>
+        </nav>
+      </b:includable>
+    </b:widget>
+  </b:section>
+  <aside class='sidebar'>
+    <!-- ADSTERRA_SLOT_4_SIDEBAR_STICKY_160x600 -->
+    <div class='ad-slot ad-slot-sidebar' data-slot='ADSTERRA_SLOT_4_SIDEBAR_STICKY_160x600'>Paste your Adsterra 160x600 sticky sidebar code inside this div.</div>
+    <b:section class='sidebar-widgets' id='sidebar' showaddelement='yes'>
+      <b:widget id='BlogSearch1' locked='false' title='Search calculators' type='BlogSearch' version='2'/>
+      <b:widget id='Label1' locked='false' title='Categories' type='Label' version='2'/>
+      <b:widget id='PopularPosts1' locked='false' title='Popular calculators' type='PopularPosts' version='2'/>
+      <b:widget id='ContactForm1' locked='false' title='Contact us' type='ContactForm' version='2'/>
+    </b:section>
+  </aside>
+</main>
+<footer class='site-footer'>
+  <div class='wrap footer-in'>
+    <div>
+      <div class='footer-brand'>FinTools Hub</div>
+      <p>Free, private calculators for the US, UK, Canada and Australia. Formula shown with every result.</p>
+    </div>
+    <div>
+      <h3>Pages</h3>
+      <b:section class='footer-pages' id='footer-pages' maxwidgets='1' showaddelement='no'>
+        <b:widget id='PageList2' locked='true' title='Pages' type='PageList' version='2'/>
+      </b:section>
+    </div>
+    <div>
+      <h3>Categories</h3>
+      <ul>
+        <li><a href='/search/label/Freelance'>Freelance</a></li>
+        <li><a href='/search/label/Loans'>Loans &amp; Mortgages</a></li>
+        <li><a href='/search/label/Investing'>Saving &amp; Investing</a></li>
+        <li><a href='/search/label/Creator'>Creator Income</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class='wrap footer-bottom'>
+    <span>&#169; <span id='year'>2026</span> FinTools Hub &#183; Estimates only, not financial advice.</span>
+    <b:section class='attribution' id='attribution' maxwidgets='1' showaddelement='no'>
+      <b:widget id='Attribution1' locked='true' title='' type='Attribution' version='2'/>
+    </b:section>
+  </div>
+</footer>
+<!-- ADSTERRA_SLOT_5_SOCIAL_BAR -->
+<div class='ad-slot ad-slot-social wrap' data-slot='ADSTERRA_SLOT_5_SOCIAL_BAR'>Paste your Adsterra Social Bar code inside this div (or just before the closing body tag).</div>
+<script type='text/javascript'>//<![CDATA[
+(function(){
+  var t=document.getElementById('nav-toggle'),n=document.getElementById('main-nav');
+  if(t&&n){t.addEventListener('click',function(){
+    var open=n.classList.toggle('open');
+    t.setAttribute('aria-expanded',open?'true':'false');
+  });}
+  var y=document.getElementById('year');
+  if(y){y.textContent=new Date().getFullYear();}
+  var s=document.getElementById('tool-search');
+  if(s){s.addEventListener('input',function(){
+    var q=s.value.toLowerCase();
+    var cards=document.querySelectorAll('.post-card');
+    cards.forEach(function(c){
+      c.style.display=(c.textContent.toLowerCase().indexOf(q)>-1)?'':'none';
+    });
+  });}
+  var tabs=document.getElementById('cat-tabs');
+  if(tabs){tabs.addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b){return;}
+    tabs.querySelectorAll('button').forEach(function(x){x.classList.remove('active');});
+    b.classList.add('active');
+    var cat=b.getAttribute('data-cat');
+    if(cat==='all'){window.location.href='/';return;}
+    var map={freelance:'Freelance',loans:'Loans',saving:'Investing',creator:'Creator'};
+    window.location.href='/search/label/'+(map[cat]||cat);
+  });}
+})();
+//]]></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compound Interest Wealth Calculator — With Inflation Adjustment | FinTools Hub</title>
+<meta name="description" content="See how your savings grow with monthly contributions and compound interest — with a year-by-year table and an inflation-adjusted real value.">
+
+<style>
+.ft{max-width:680px;margin:18px auto;padding:24px;border:1px solid #E2E8F0;border-radius:16px;background:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;color:#0F172A;box-sizing:border-box}
+.ft h2{margin:0 0 8px;font-size:24px;color:#0F172A}
+.ft p.lead{margin:0 0 18px;color:#475569;font-size:15.5px}
+.ft label{display:block;margin-bottom:14px;font-weight:600;font-size:15px}
+.ft input,.ft select{display:block;width:100%;min-height:50px;padding:11px 13px;font-size:16px;margin-top:6px;border:1.5px solid #CBD5E1;border-radius:10px;font-family:inherit;background:#fff;box-sizing:border-box}
+.ft input:focus,.ft select:focus{outline:3px solid rgba(37,99,235,.25);border-color:#2563EB}
+.ft .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ft button{width:100%;min-height:52px;background:#2563EB;color:#fff;border:0;border-radius:10px;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit}
+.ft button:hover{background:#1D4ED8}
+.ft .out{background:#EFF6FF;border:1px solid #BFDBFE;border-radius:12px;padding:18px;font-size:16px;margin-top:18px}
+.ft .out .big{font-size:26px;font-weight:800;color:#0F172A}
+.ft .out table{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}
+.ft .out th,.ft .out td{border:1px solid #DBEAFE;padding:8px 10px;text-align:left}
+.ft .out th{background:#DBEAFE}
+.ft .note{font-size:13.5px;color:#64748B;margin:14px 0 0}
+.ft .guide{margin-top:26px;font-size:15.5px;line-height:1.7;color:#334155}
+.ft .guide h3{color:#0F172A;font-size:19px;margin:22px 0 8px}
+.ft .guide h4{color:#0F172A;font-size:16.5px;margin:18px 0 6px}
+.ft .ad-slot{background:#F8FAFC;border:1px dashed #CBD5E1;border-radius:10px;min-height:250px;display:flex;align-items:center;justify-content:center;color:#94A3B8;font-size:13px;text-align:center;padding:10px;margin-top:18px;box-sizing:border-box}
+@media(max-width:560px){.ft{padding:18px}.ft .row{grid-template-columns:1fr}.ft .out .big{font-size:22px}}
+</style>
+
+</head>
+<body>
+<div class="ft">
+<h2>Compound Interest Wealth Calculator — With Inflation Adjustment</h2>
+<p class="lead">See how your savings grow with monthly contributions and compound interest — with a year-by-year table and an inflation-adjusted real value.</p>
+<div class="row">
+<label>Starting amount / principal ($)
+<input id="ci-principal" type="number" inputmode="decimal" min="0" step="any" value="10000"></label>
+<label>Monthly contribution ($)
+<input id="ci-monthly" type="number" inputmode="decimal" min="0" step="any" value="200"></label>
+</div>
+<div class="row">
+<label>Annual interest / return rate (%)
+<input id="ci-rate" type="number" inputmode="decimal" min="0" step="any" value="7"></label>
+<label>Number of years
+<input id="ci-years" type="number" inputmode="decimal" min="0" step="any" value="10"></label>
+</div>
+<label style="display:flex;align-items:center;gap:10px;font-weight:600"><input id="ci-infl" type="checkbox" checked style="width:22px;height:22px;min-height:22px;margin:0"> Adjust for inflation (show value in today's money, 3%/yr)</label>
+<button type="button" onclick="document.getElementById('ci-out').scrollIntoView()">Calculate growth</button>
+<div id="ci-out" class="out" aria-live="polite"></div>
+<!-- ADSTERRA_SLOT_3_BELOW_RESULT_NATIVE -->
+<div class="ad-slot" data-slot="ADSTERRA_SLOT_3_BELOW_RESULT_NATIVE">Paste your Adsterra native ads code inside this div.</div>
+<p class="note">Monthly compounding. Future value = principal × (1+r)^n + monthly × ((1+r)^n − 1)/r. Past returns do not guarantee future results. Estimate only — not financial advice.</p>
+<div class="guide">
+<h3>Compound interest: the most powerful idea in personal finance</h3>
+<p>Compound interest means your money earns returns, and then those returns earn returns of their own. The effect looks slow at first and then accelerates — which is why starting early beats investing more later. Someone who invests $200 a month from age 25 will usually end up with far more at 65 than someone who invests $400 a month from age 40, even though the second person put in more cash. The three inputs that matter are how much you contribute, the annual return, and — above all — how many years you let it run. This calculator shows the year-by-year table so you can see the curve bend upward, and the inflation toggle shows the honest version: at 3% inflation, $100,000 in ten years buys roughly what $74,000 buys today. That is not a reason to avoid investing — cash in a drawer loses value faster — it is a reason to invest in assets that historically beat inflation, such as diversified index funds, and to keep contributing through market falls. In the US, a 401(k) or Roth IRA adds tax advantages on top of compounding; in the UK, an ISA or pension does the same. The 7% figure used here is a long-run stock-market planning assumption, not a guarantee — real returns vary every year. The habit matters more than the exact rate: automate a monthly contribution, increase it with every pay rise, and leave it alone.</p>
+<h4>Frequently asked questions</h4>
+<p><strong>What is a realistic annual return to assume?</strong> Long-run US stock market returns average around 7% after inflation; planners often use 6–7% nominal for illustration. It is not guaranteed.</p>
+<p><strong>How does the inflation toggle work?</strong> It discounts the future value by 3% a year, showing what your money would be worth in today's purchasing power.</p>
+<p><strong>Is compound interest the same as simple interest?</strong> No. Simple interest pays only on the original amount; compound interest pays on the amount plus all past interest — the difference grows every year.</p>
+</div>
+</div>
+<script>
+function calcCompound(principal, monthly, annualRate, years, inflationOn) {
+  principal = parseFloat(principal) || 0; monthly = parseFloat(monthly) || 0;
+  annualRate = parseFloat(annualRate) || 0; years = parseFloat(years) || 0;
+  var r = annualRate / 100 / 12; var n = Math.round(years * 12);
+  var fv = principal * Math.pow(1 + r, n);
+  if (r > 0) { fv += monthly * (Math.pow(1 + r, n) - 1) / r; } else { fv += monthly * n; }
+  var totalContrib = principal + monthly * n;
+  var realValue = inflationOn ? fv / Math.pow(1.03, years) : fv;
+  var rows = []; var bal = principal;
+  for (var y = 1; y <= years; y++) {
+    for (var m = 0; m < 12; m++) { bal = bal * (1 + r) + monthly; }
+    rows.push({ year: y, balance: bal, contributed: principal + monthly * 12 * y, interest: bal - (principal + monthly * 12 * y) });
+  }
+  return { futureValue: fv, totalContributed: totalContrib, interestEarned: fv - totalContrib, realValue: realValue, rows: rows };
+}
+if (typeof document !== "undefined" && document.getElementById) {
+  (function(){
+    function fmt(n){ return "$" + n.toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 2}); }
+    function calc(){
+      var infl = document.getElementById("ci-infl").checked;
+      var r = calcCompound(document.getElementById("ci-principal").value, document.getElementById("ci-monthly").value, document.getElementById("ci-rate").value, document.getElementById("ci-years").value, infl);
+      var rowsHtml = r.rows.map(function(row){ return "<tr><td>Year " + row.year + "</td><td>" + fmt(row.balance) + "</td><td>" + fmt(row.contributed) + "</td><td>" + fmt(row.interest) + "</td></tr>"; }).join("");
+      document.getElementById("ci-out").innerHTML =
+        "Future value: <strong class=\"big\">" + fmt(r.futureValue) + "</strong>" +
+        "<table><tr><th>Item</th><th>Amount</th></tr>" +
+        "<tr><td>Total you contributed</td><td>" + fmt(r.totalContributed) + "</td></tr>" +
+        "<tr><td>Interest / growth earned</td><td><strong>" + fmt(r.interestEarned) + "</strong></td></tr>" +
+        "<tr><td>Value in today's money (3% inflation)</td><td>" + fmt(r.realValue) + "</td></tr></table>" +
+        "<h4 style='margin:18px 0 8px'>Year-by-year growth</h4>" +
+        "<table><tr><th>Year</th><th>Balance</th><th>Contributed</th><th>Growth</th></tr>" + rowsHtml + "</table>";
+    }
+    ["ci-principal","ci-monthly","ci-rate","ci-years","ci-infl"].forEach(function(id){ document.getElementById(id).addEventListener("input", calc); document.getElementById(id).addEventListener("change", calc); });
+    calc();
+  })();
+}
+</script>
+</body>
+</html>

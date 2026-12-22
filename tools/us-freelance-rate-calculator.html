@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>US Freelance Rate Calculator — Hourly, Day &amp; Project Rates | FinTools Hub</title>
+<meta name="description" content="Find the hourly rate that actually covers your income goal, business expenses and the 15.3% US self-employment tax.">
+
+<style>
+.ft{max-width:680px;margin:18px auto;padding:24px;border:1px solid #E2E8F0;border-radius:16px;background:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;color:#0F172A;box-sizing:border-box}
+.ft h2{margin:0 0 8px;font-size:24px;color:#0F172A}
+.ft p.lead{margin:0 0 18px;color:#475569;font-size:15.5px}
+.ft label{display:block;margin-bottom:14px;font-weight:600;font-size:15px}
+.ft input,.ft select{display:block;width:100%;min-height:50px;padding:11px 13px;font-size:16px;margin-top:6px;border:1.5px solid #CBD5E1;border-radius:10px;font-family:inherit;background:#fff;box-sizing:border-box}
+.ft input:focus,.ft select:focus{outline:3px solid rgba(37,99,235,.25);border-color:#2563EB}
+.ft .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ft button{width:100%;min-height:52px;background:#2563EB;color:#fff;border:0;border-radius:10px;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit}
+.ft button:hover{background:#1D4ED8}
+.ft .out{background:#EFF6FF;border:1px solid #BFDBFE;border-radius:12px;padding:18px;font-size:16px;margin-top:18px}
+.ft .out .big{font-size:26px;font-weight:800;color:#0F172A}
+.ft .out table{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}
+.ft .out th,.ft .out td{border:1px solid #DBEAFE;padding:8px 10px;text-align:left}
+.ft .out th{background:#DBEAFE}
+.ft .note{font-size:13.5px;color:#64748B;margin:14px 0 0}
+.ft .guide{margin-top:26px;font-size:15.5px;line-height:1.7;color:#334155}
+.ft .guide h3{color:#0F172A;font-size:19px;margin:22px 0 8px}
+.ft .guide h4{color:#0F172A;font-size:16.5px;margin:18px 0 6px}
+.ft .ad-slot{background:#F8FAFC;border:1px dashed #CBD5E1;border-radius:10px;min-height:250px;display:flex;align-items:center;justify-content:center;color:#94A3B8;font-size:13px;text-align:center;padding:10px;margin-top:18px;box-sizing:border-box}
+@media(max-width:560px){.ft{padding:18px}.ft .row{grid-template-columns:1fr}.ft .out .big{font-size:22px}}
+</style>
+
+</head>
+<body>
+<div class="ft">
+<h2>US Freelance Rate Calculator — Hourly, Day &amp; Project Rates</h2>
+<p class="lead">Find the hourly rate that actually covers your income goal, business expenses and the 15.3% US self-employment tax.</p>
+<label>Annual income goal — what you want to keep ($)
+<input id="fl-goal" type="number" inputmode="decimal" min="0" step="any" value="80000"></label>
+<label>Annual business expenses — software, laptop, insurance, home office ($)
+<input id="fl-exp" type="number" inputmode="decimal" min="0" step="any" value="5000"></label>
+<div class="row">
+<label>Billable hours per week
+<input id="fl-hours" type="number" inputmode="decimal" min="0" step="any" value="30"></label>
+<label>Billable weeks per year
+<input id="fl-weeks" type="number" inputmode="decimal" min="0" step="any" value="48"></label>
+</div>
+<button type="button" onclick="document.getElementById('fl-out').scrollIntoView()">Calculate my rate</button>
+<div id="fl-out" class="out" aria-live="polite"></div>
+<!-- ADSTERRA_SLOT_3_BELOW_RESULT_NATIVE -->
+<div class="ad-slot" data-slot="ADSTERRA_SLOT_3_BELOW_RESULT_NATIVE">Paste your Adsterra native ads code inside this div.</div>
+<p class="note">Method: gross needed = (income goal + expenses) / (1 − 0.153). Hourly rate = gross needed / billable hours. Estimate only — not tax advice. US self-employment tax is 15.3%.</p>
+<div class="guide">
+<h3>How to price your freelance work in the US (and the UK)</h3>
+<p>Most new freelancers make the same mistake: they take their old salary, divide it by 2,000 hours, and call that their hourly rate. That number is far too low. As an employee, your employer paid roughly 7.65% of your pay in Social Security and Medicare taxes, covered part of your health insurance, gave you paid holidays, and absorbed your software, laptop and office costs. As a freelancer, every one of those costs lands on you — and the US self-employment tax alone is 15.3% on your net profit. This calculator starts from the income you actually want to keep, adds your business expenses, then grosses the total up for that 15.3% tax so the rate you quote already covers it. It also uses billable hours, not total hours: most freelancers bill only 20 to 30 hours a week once admin, marketing and learning are counted. Use the day rate for short engagements and the project rate as a floor when scoping fixed-price work — never quote below it. Revisit your rate every six months, or whenever your expenses, tax situation or demand changes. UK freelancers can use the same logic with National Insurance and income tax in place of the 15.3% figure, and the principle is identical: price the business you run, not just the hours you work.</p>
+<h4>Frequently asked questions</h4>
+<p><strong>What is the US self-employment tax rate?</strong> It is 15.3% — 12.4% Social Security (up to the annual wage base) plus 2.9% Medicare — applied to 92.35% of your net freelance profit. This calculator uses the full 15.3% as a planning figure.</p>
+<p><strong>How many billable hours should I assume per week?</strong> Most freelancers bill 20–30 hours a week. Start with 25 and adjust after tracking your real time for a month.</p>
+<p><strong>Should I charge a day rate or an hourly rate?</strong> Day rates suit workshops, on-site work and short retainers; hourly rates suit open-ended tasks. Both come from the same hourly figure, so quote whichever the client expects.</p>
+</div>
+</div>
+<script>
+function calcFreelance(goal, expenses, hoursPerWeek, weeksPerYear) {
+  goal = parseFloat(goal) || 0; expenses = parseFloat(expenses) || 0;
+  hoursPerWeek = parseFloat(hoursPerWeek) || 0; weeksPerYear = parseFloat(weeksPerYear) || 0;
+  var gross = (goal + expenses) / (1 - 0.153);
+  var billable = hoursPerWeek * weeksPerYear;
+  var hourly = billable > 0 ? gross / billable : 0;
+  return { grossNeeded: gross, hourly: hourly, dayRate: hourly * 8, projectRate: hourly * 40, seTax: gross * 0.153 };
+}
+function fmt(n){ return "$" + n.toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 2}); }
+if (typeof document !== "undefined" && document.getElementById) {
+  (function(){
+    function calc(){
+      var r = calcFreelance(document.getElementById("fl-goal").value, document.getElementById("fl-exp").value, document.getElementById("fl-hours").value, document.getElementById("fl-weeks").value);
+      document.getElementById("fl-out").innerHTML =
+        "Gross income needed (after 15.3% SE tax): <strong class=\"big\">" + fmt(r.grossNeeded) + "</strong><br>" +
+        "Your hourly rate: <strong class=\"big\">" + fmt(r.hourly) + "/hr</strong>" +
+        "<table><tr><th>Rate</th><th>Amount</th></tr>" +
+        "<tr><td>Hourly rate</td><td><strong>" + fmt(r.hourly) + "</strong></td></tr>" +
+        "<tr><td>Day rate (8 hrs)</td><td><strong>" + fmt(r.dayRate) + "</strong></td></tr>" +
+        "<tr><td>Project week (40 hrs)</td><td><strong>" + fmt(r.projectRate) + "</strong></td></tr>" +
+        "<tr><td>Est. self-employment tax</td><td>" + fmt(r.seTax) + "</td></tr></table>";
+    }
+    ["fl-goal","fl-exp","fl-hours","fl-weeks"].forEach(function(id){ document.getElementById(id).addEventListener("input", calc); });
+    calc();
+  })();
+}
+</script>
+</body>
+</html>
