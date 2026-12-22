@@ -201,8 +201,7 @@ img{max-width:100%;height:auto}
             <!-- ADSTERRA_SLOT_2_IN_TOOL_300x250 -->
             <div class='ad-slot ad-slot-in-tool' data-slot='ADSTERRA_SLOT_2_IN_TOOL_300x250'>Paste your Adsterra 300x250 code inside this div.</div>
             <div class='post-body'><data:post.body/></div>
-            <!-- ADSTERRA_SLOT_3_BELOW_RESULT_NATIVE -->
-            <div class='ad-slot ad-slot-below-result' data-slot='ADSTERRA_SLOT_3_BELOW_RESULT_NATIVE'>Paste your Adsterra native ads code inside this div.</div>
+            <!-- NOTE (Phase 2 fix): the native ad slot below the result was removed from this theme on purpose. It lives ONLY inside each tool's own result card (tools/*.html and the imported tool posts), so the native ad renders once, right below the calculation result, with zero double-load. Do not re-add a native slot div here. -->
             <section class='related-tools'>
               <h2>Related tools you may also need</h2>
               <p>Keep exploring — most readers use two or three of these together.</p>

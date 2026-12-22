@@ -38,7 +38,7 @@ CSS/JS, system fonts, no external libraries. All calculations run in the browser
 |---|---|---|
 | `ADSTERRA_SLOT_1_TOP_BANNER_728x90_320x50` | Below sticky header (theme) | 728×90 / 320×50 banner |
 | `ADSTERRA_SLOT_2_IN_TOOL_300x250` | Above tool content on single posts (theme) | 300×250 |
-| `ADSTERRA_SLOT_3_BELOW_RESULT_NATIVE` | Directly under each tool result (theme + all 5 tools) | Native ads |
+| `ADSTERRA_SLOT_3_BELOW_RESULT_NATIVE` | Directly under each tool result — inside the 5 tool posts ONLY (removed from theme in Phase 2, so it renders once, no double-load) | Native ads |
 | `ADSTERRA_SLOT_4_SIDEBAR_STICKY_160x600` | Desktop sticky sidebar (theme) | 160×600 |
 | `ADSTERRA_SLOT_5_SOCIAL_BAR` | Right before `</body>` (theme) | Social Bar |
 
