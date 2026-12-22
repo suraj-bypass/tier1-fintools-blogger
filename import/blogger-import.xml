@@ -1,20 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom">
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:app="http://www.w3.org/2007/app" xmlns:thr="http://purl.org/syndication/thread/1.0">
 <title>FinTools Hub</title>
-<id>tag:blogger.com,1999:blog-0000000000000000</id>
+<id>tag:blogger.com,1999:blog-1919743613971573045</id>
 <updated>2026-12-23T09:00:00Z</updated>
 <author><name>FinTools Hub</name></author>
-<link rel="self" type="application/atom+xml" href="https://YOUR-BLOG.blogspot.com/feeds/posts/default"/>
-<link rel="alternate" type="text/html" href="https://YOUR-BLOG.blogspot.com/"/>
+<link rel="self" type="application/atom+xml" href="https://finmetrictools.blogspot.com/feeds/posts/default"/>
+<link rel="alternate" type="text/html" href="https://finmetrictools.blogspot.com/"/>
 <generator version="1.0" uri="https://www.blogger.com/">Blogger</generator>
 <entry>
-<id>tag:blogger.com,1999:blog-0000000000000000.post-us-freelance-rate-calculator</id>
+<id>tag:blogger.com,1999:blog-1919743613971573045.post-us-freelance-rate-calculator</id>
 <published>2026-12-23T09:00:00Z</published>
 <updated>2026-12-23T09:00:00Z</updated>
 <title type="text">US Freelance Rate Calculator — Hourly, Day &amp; Project Rates</title>
 <author><name>FinTools Hub</name></author>
 <category scheme="http://schemas.google.com/blogger/2008/kind" term="http://schemas.google.com/blogger/2008/kind#post"/>
 <category scheme="http://www.blogger.com/atom/ns#" term="Freelance"/><category scheme="http://www.blogger.com/atom/ns#" term="Calculators"/><category scheme="http://www.blogger.com/atom/ns#" term="Money"/>
+<app:control><app:draft>no</app:draft></app:control>
 <content type="html"><![CDATA[<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -106,16 +107,17 @@ if (typeof document !== "undefined" && document.getElementById) {
 </body>
 </html>
 ]]></content>
-<link rel="alternate" type="text/html" href="https://YOUR-BLOG.blogspot.com/2026/12/us-freelance-rate-calculator.html"/>
+<link rel="alternate" type="text/html" href="https://finmetrictools.blogspot.com/2026/12/us-freelance-rate-calculator.html"/>
 </entry>
 <entry>
-<id>tag:blogger.com,1999:blog-0000000000000000.post-loan-mortgage-payment-calculator</id>
+<id>tag:blogger.com,1999:blog-1919743613971573045.post-loan-mortgage-payment-calculator</id>
 <published>2026-12-23T09:00:00Z</published>
 <updated>2026-12-23T09:00:00Z</updated>
 <title type="text">Loan &amp; Mortgage Payment Calculator (USD, GBP, CAD, AUD)</title>
 <author><name>FinTools Hub</name></author>
 <category scheme="http://schemas.google.com/blogger/2008/kind" term="http://schemas.google.com/blogger/2008/kind#post"/>
 <category scheme="http://www.blogger.com/atom/ns#" term="Loans"/><category scheme="http://www.blogger.com/atom/ns#" term="Mortgage"/><category scheme="http://www.blogger.com/atom/ns#" term="Calculators"/>
+<app:control><app:draft>no</app:draft></app:control>
 <content type="html"><![CDATA[<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -208,16 +210,17 @@ if (typeof document !== "undefined" && document.getElementById) {
 </body>
 </html>
 ]]></content>
-<link rel="alternate" type="text/html" href="https://YOUR-BLOG.blogspot.com/2026/12/loan-mortgage-payment-calculator.html"/>
+<link rel="alternate" type="text/html" href="https://finmetrictools.blogspot.com/2026/12/loan-mortgage-payment-calculator.html"/>
 </entry>
 <entry>
-<id>tag:blogger.com,1999:blog-0000000000000000.post-subscription-cost-auditor</id>
+<id>tag:blogger.com,1999:blog-1919743613971573045.post-subscription-cost-auditor</id>
 <published>2026-12-23T09:00:00Z</published>
 <updated>2026-12-23T09:00:00Z</updated>
 <title type="text">Subscription Cost Auditor — Find What Your Subscriptions Really Cost</title>
 <author><name>FinTools Hub</name></author>
 <category scheme="http://schemas.google.com/blogger/2008/kind" term="http://schemas.google.com/blogger/2008/kind#post"/>
 <category scheme="http://www.blogger.com/atom/ns#" term="Saving"/><category scheme="http://www.blogger.com/atom/ns#" term="Calculators"/><category scheme="http://www.blogger.com/atom/ns#" term="Money"/>
+<app:control><app:draft>no</app:draft></app:control>
 <content type="html"><![CDATA[<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -332,16 +335,17 @@ if (typeof document !== "undefined" && document.getElementById) {
 </body>
 </html>
 ]]></content>
-<link rel="alternate" type="text/html" href="https://YOUR-BLOG.blogspot.com/2026/12/subscription-cost-auditor.html"/>
+<link rel="alternate" type="text/html" href="https://finmetrictools.blogspot.com/2026/12/subscription-cost-auditor.html"/>
 </entry>
 <entry>
-<id>tag:blogger.com,1999:blog-0000000000000000.post-compound-interest-wealth-calculator</id>
+<id>tag:blogger.com,1999:blog-1919743613971573045.post-compound-interest-wealth-calculator</id>
 <published>2026-12-23T09:00:00Z</published>
 <updated>2026-12-23T09:00:00Z</updated>
 <title type="text">Compound Interest Wealth Calculator — With Inflation Adjustment</title>
 <author><name>FinTools Hub</name></author>
 <category scheme="http://schemas.google.com/blogger/2008/kind" term="http://schemas.google.com/blogger/2008/kind#post"/>
 <category scheme="http://www.blogger.com/atom/ns#" term="Investing"/><category scheme="http://www.blogger.com/atom/ns#" term="Saving"/><category scheme="http://www.blogger.com/atom/ns#" term="Calculators"/>
+<app:control><app:draft>no</app:draft></app:control>
 <content type="html"><![CDATA[<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -445,16 +449,17 @@ if (typeof document !== "undefined" && document.getElementById) {
 </body>
 </html>
 ]]></content>
-<link rel="alternate" type="text/html" href="https://YOUR-BLOG.blogspot.com/2026/12/compound-interest-wealth-calculator.html"/>
+<link rel="alternate" type="text/html" href="https://finmetrictools.blogspot.com/2026/12/compound-interest-wealth-calculator.html"/>
 </entry>
 <entry>
-<id>tag:blogger.com,1999:blog-0000000000000000.post-creator-rpm-income-estimator</id>
+<id>tag:blogger.com,1999:blog-1919743613971573045.post-creator-rpm-income-estimator</id>
 <published>2026-12-23T09:00:00Z</published>
 <updated>2026-12-23T09:00:00Z</updated>
 <title type="text">Creator RPM Income Estimator — YouTube, Blog &amp; TikTok Earnings</title>
 <author><name>FinTools Hub</name></author>
 <category scheme="http://schemas.google.com/blogger/2008/kind" term="http://schemas.google.com/blogger/2008/kind#post"/>
 <category scheme="http://www.blogger.com/atom/ns#" term="Creator"/><category scheme="http://www.blogger.com/atom/ns#" term="Calculators"/><category scheme="http://www.blogger.com/atom/ns#" term="Money"/>
+<app:control><app:draft>no</app:draft></app:control>
 <content type="html"><![CDATA[<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -546,15 +551,16 @@ if (typeof document !== "undefined" && document.getElementById) {
 </body>
 </html>
 ]]></content>
-<link rel="alternate" type="text/html" href="https://YOUR-BLOG.blogspot.com/2026/12/creator-rpm-income-estimator.html"/>
+<link rel="alternate" type="text/html" href="https://finmetrictools.blogspot.com/2026/12/creator-rpm-income-estimator.html"/>
 </entry>
 <entry>
-<id>tag:blogger.com,1999:blog-0000000000000000.page-about-us</id>
+<id>tag:blogger.com,1999:blog-1919743613971573045.page-about-us</id>
 <published>2026-12-23T09:00:00Z</published>
 <updated>2026-12-23T09:00:00Z</updated>
 <title type="text">About Us</title>
 <author><name>FinTools Hub</name></author>
 <category scheme="http://schemas.google.com/blogger/2008/kind" term="http://schemas.google.com/blogger/2008/kind#page"/>
+<app:control><app:draft>no</app:draft></app:control>
 <content type="html"><![CDATA[<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -586,15 +592,16 @@ button{background:#2563EB;color:#fff;border:0;border-radius:10px;min-height:50px
 </body>
 </html>
 ]]></content>
-<link rel="alternate" type="text/html" href="https://YOUR-BLOG.blogspot.com/p/about-us.html"/>
+<link rel="alternate" type="text/html" href="https://finmetrictools.blogspot.com/p/about-us.html"/>
 </entry>
 <entry>
-<id>tag:blogger.com,1999:blog-0000000000000000.page-privacy-policy</id>
+<id>tag:blogger.com,1999:blog-1919743613971573045.page-privacy-policy</id>
 <published>2026-12-23T09:00:00Z</published>
 <updated>2026-12-23T09:00:00Z</updated>
 <title type="text">Privacy Policy</title>
 <author><name>FinTools Hub</name></author>
 <category scheme="http://schemas.google.com/blogger/2008/kind" term="http://schemas.google.com/blogger/2008/kind#page"/>
+<app:control><app:draft>no</app:draft></app:control>
 <content type="html"><![CDATA[<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -636,15 +643,16 @@ button{background:#2563EB;color:#fff;border:0;border-radius:10px;min-height:50px
 </body>
 </html>
 ]]></content>
-<link rel="alternate" type="text/html" href="https://YOUR-BLOG.blogspot.com/p/privacy-policy.html"/>
+<link rel="alternate" type="text/html" href="https://finmetrictools.blogspot.com/p/privacy-policy.html"/>
 </entry>
 <entry>
-<id>tag:blogger.com,1999:blog-0000000000000000.page-terms-of-use</id>
+<id>tag:blogger.com,1999:blog-1919743613971573045.page-terms-of-use</id>
 <published>2026-12-23T09:00:00Z</published>
 <updated>2026-12-23T09:00:00Z</updated>
 <title type="text">Terms of Use</title>
 <author><name>FinTools Hub</name></author>
 <category scheme="http://schemas.google.com/blogger/2008/kind" term="http://schemas.google.com/blogger/2008/kind#page"/>
+<app:control><app:draft>no</app:draft></app:control>
 <content type="html"><![CDATA[<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -684,15 +692,16 @@ button{background:#2563EB;color:#fff;border:0;border-radius:10px;min-height:50px
 </body>
 </html>
 ]]></content>
-<link rel="alternate" type="text/html" href="https://YOUR-BLOG.blogspot.com/p/terms-of-use.html"/>
+<link rel="alternate" type="text/html" href="https://finmetrictools.blogspot.com/p/terms-of-use.html"/>
 </entry>
 <entry>
-<id>tag:blogger.com,1999:blog-0000000000000000.page-disclaimer</id>
+<id>tag:blogger.com,1999:blog-1919743613971573045.page-disclaimer</id>
 <published>2026-12-23T09:00:00Z</published>
 <updated>2026-12-23T09:00:00Z</updated>
 <title type="text">Disclaimer</title>
 <author><name>FinTools Hub</name></author>
 <category scheme="http://schemas.google.com/blogger/2008/kind" term="http://schemas.google.com/blogger/2008/kind#page"/>
+<app:control><app:draft>no</app:draft></app:control>
 <content type="html"><![CDATA[<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -728,15 +737,16 @@ button{background:#2563EB;color:#fff;border:0;border-radius:10px;min-height:50px
 </body>
 </html>
 ]]></content>
-<link rel="alternate" type="text/html" href="https://YOUR-BLOG.blogspot.com/p/disclaimer.html"/>
+<link rel="alternate" type="text/html" href="https://finmetrictools.blogspot.com/p/disclaimer.html"/>
 </entry>
 <entry>
-<id>tag:blogger.com,1999:blog-0000000000000000.page-contact-us</id>
+<id>tag:blogger.com,1999:blog-1919743613971573045.page-contact-us</id>
 <published>2026-12-23T09:00:00Z</published>
 <updated>2026-12-23T09:00:00Z</updated>
 <title type="text">Contact Us</title>
 <author><name>FinTools Hub</name></author>
 <category scheme="http://schemas.google.com/blogger/2008/kind" term="http://schemas.google.com/blogger/2008/kind#page"/>
+<app:control><app:draft>no</app:draft></app:control>
 <content type="html"><![CDATA[<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -773,6 +783,6 @@ button{background:#2563EB;color:#fff;border:0;border-radius:10px;min-height:50px
 </body>
 </html>
 ]]></content>
-<link rel="alternate" type="text/html" href="https://YOUR-BLOG.blogspot.com/p/contact-us.html"/>
+<link rel="alternate" type="text/html" href="https://finmetrictools.blogspot.com/p/contact-us.html"/>
 </entry>
 </feed>
