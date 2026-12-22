@@ -1,0 +1,78 @@
+<style>
+.ft{max-width:680px;margin:18px auto;padding:24px;border:1px solid #E2E8F0;border-radius:16px;background:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;color:#0F172A;box-sizing:border-box}
+.ft h2{margin:0 0 8px;font-size:24px;color:#0F172A}
+.ft p.lead{margin:0 0 18px;color:#475569;font-size:15.5px}
+.ft label{display:block;margin-bottom:14px;font-weight:600;font-size:15px}
+.ft input,.ft select{display:block;width:100%;min-height:50px;padding:11px 13px;font-size:16px;margin-top:6px;border:1.5px solid #CBD5E1;border-radius:10px;font-family:inherit;background:#fff;box-sizing:border-box}
+.ft input:focus,.ft select:focus{outline:3px solid rgba(37,99,235,.25);border-color:#2563EB}
+.ft .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ft button{width:100%;min-height:52px;background:#2563EB;color:#fff;border:0;border-radius:10px;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit}
+.ft button:hover{background:#1D4ED8}
+.ft .out{background:#EFF6FF;border:1px solid #BFDBFE;border-radius:12px;padding:18px;font-size:16px;margin-top:18px}
+.ft .out .big{font-size:26px;font-weight:800;color:#0F172A}
+.ft .out table{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}
+.ft .out th,.ft .out td{border:1px solid #DBEAFE;padding:8px 10px;text-align:left}
+.ft .out th{background:#DBEAFE}
+.ft .note{font-size:13.5px;color:#64748B;margin:14px 0 0}
+.ft .guide{margin-top:26px;font-size:15.5px;line-height:1.7;color:#334155}
+.ft .guide h3{color:#0F172A;font-size:19px;margin:22px 0 8px}
+.ft .guide h4{color:#0F172A;font-size:16.5px;margin:18px 0 6px}
+.ft .ad-slot{background:#F8FAFC;border:1px dashed #CBD5E1;border-radius:10px;min-height:250px;display:flex;align-items:center;justify-content:center;color:#94A3B8;font-size:13px;text-align:center;padding:10px;margin-top:18px;box-sizing:border-box}
+@media(max-width:560px){.ft{padding:18px}.ft .row{grid-template-columns:1fr}.ft .out .big{font-size:22px}}
+</style>
+<div class="ft">
+<h2>Loan &amp; Mortgage Payment Calculator (USD, GBP, CAD, AUD)</h2>
+<p class="lead">Calculate your monthly payment, total interest and total cost for any fixed-rate loan or mortgage — in US dollars, pounds, Canadian or Australian dollars.</p>
+<label>Currency
+<select id="ln-cur"><option value="USD">USD — US Dollar ($)</option><option value="GBP">GBP — British Pound (£)</option><option value="CAD">CAD — Canadian Dollar (C$)</option><option value="AUD">AUD — Australian Dollar (A$)</option></select></label>
+<label>Loan / mortgage amount
+<input id="ln-amount" type="number" inputmode="decimal" min="0" step="any" value="300000"></label>
+<div class="row">
+<label>Annual interest rate (%)
+<input id="ln-rate" type="number" inputmode="decimal" min="0" step="any" value="6.5"></label>
+<label>Loan term (years)
+<input id="ln-years" type="number" inputmode="decimal" min="0" step="any" value="30"></label>
+</div>
+<button type="button" onclick="document.getElementById('ln-out').scrollIntoView()">Calculate payment</button>
+<div id="ln-out" class="out" aria-live="polite"></div>
+<!-- ADSTERRA_SLOT_3_BELOW_RESULT_NATIVE -->
+<div class="ad-slot" data-slot="ADSTERRA_SLOT_3_BELOW_RESULT_NATIVE">Paste your Adsterra native ads code inside this div.</div>
+<p class="note">Formula: M = P × r(1+r)^n / ((1+r)^n − 1), where r is the monthly rate and n is the number of payments. Principal and interest only — taxes, insurance and fees are extra. Estimate only — not financial advice.</p>
+<div class="guide">
+<h3>How mortgage and loan payments work in the US, UK, Canada and Australia</h3>
+<p>Every fixed-rate loan payment follows the same formula: your monthly payment is set so the loan is fully repaid — principal plus interest — by the end of the term. Early on, most of each payment goes to interest; by the final years, almost all of it goes to principal. That is why the total interest on a 30-year mortgage can rival the amount you borrowed, and why even a small rate difference matters so much. On a $300,000 loan, the gap between 6.5% and 7.5% is roughly $200 a month — over $70,000 across 30 years. In the UK, most mortgages are fixed for 2 or 5 years and then revert to a variable rate, so borrowers should budget for the reversion rate, not just the teaser deal. In Canada, rates are quoted as semi-annual compounded, and in Australia most home loans are variable, so the payment shown here is a snapshot at today's rate. Two levers cut your interest bill more than anything else: a shorter term, and overpaying whenever you can. Even $100 extra a month on a 30-year loan can shave years off the term and tens of thousands off the total interest. Use this calculator before you make an offer, compare at least three lenders, and never borrow the maximum a bank offers — borrow what fits your monthly budget with room to spare.</p>
+<h4>Frequently asked questions</h4>
+<p><strong>What is the monthly payment on a $300,000 mortgage at 6.5% for 30 years?</strong> About $1,896 per month for principal and interest, with total interest of roughly $382,000 over the full term.</p>
+<p><strong>Is a 15-year or 30-year mortgage better?</strong> A 15-year loan has a much higher monthly payment but far less total interest. Choose 30 years if cash flow matters, and overpay when you can.</p>
+<p><strong>Does this include taxes and insurance?</strong> No — this is principal and interest only. Add property tax, homeowner insurance and PMI or HOA fees for your true monthly cost.</p>
+</div>
+</div>
+<script>
+function calcLoan(principal, annualRate, years) {
+  principal = parseFloat(principal) || 0; annualRate = parseFloat(annualRate) || 0; years = parseFloat(years) || 0;
+  var n = years * 12; var r = annualRate / 100 / 12;
+  var monthly = 0;
+  if (n > 0) { monthly = r > 0 ? principal * r * Math.pow(1 + r, n) / (Math.pow(1 + r, n) - 1) : principal / n; }
+  var totalPaid = monthly * n; var totalInterest = totalPaid - principal;
+  return { monthly: monthly, totalPaid: totalPaid, totalInterest: totalInterest, months: n };
+}
+function fmtCur(n, sym){ return sym + n.toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 2}); }
+if (typeof document !== "undefined" && document.getElementById) {
+  (function(){
+    var SYM = {USD: "$", GBP: "£", CAD: "C$", AUD: "A$"};
+    function calc(){
+      var sel = document.getElementById("ln-cur"); var sym = SYM[sel.value] || "$";
+      var r = calcLoan(document.getElementById("ln-amount").value, document.getElementById("ln-rate").value, document.getElementById("ln-years").value);
+      document.getElementById("ln-out").innerHTML =
+        "Monthly payment: <strong class=\"big\">" + fmtCur(r.monthly, sym) + "</strong>" +
+        "<table><tr><th>Item</th><th>Amount</th></tr>" +
+        "<tr><td>Monthly payment (principal + interest)</td><td><strong>" + fmtCur(r.monthly, sym) + "</strong></td></tr>" +
+        "<tr><td>Total interest over the loan</td><td>" + fmtCur(r.totalInterest, sym) + "</td></tr>" +
+        "<tr><td>Total amount paid</td><td>" + fmtCur(r.totalPaid, sym) + "</td></tr>" +
+        "<tr><td>Number of payments</td><td>" + r.months + "</td></tr></table>";
+    }
+    ["ln-cur","ln-amount","ln-rate","ln-years"].forEach(function(id){ document.getElementById(id).addEventListener("input", calc); document.getElementById(id).addEventListener("change", calc); });
+    calc();
+  })();
+}
+</script>

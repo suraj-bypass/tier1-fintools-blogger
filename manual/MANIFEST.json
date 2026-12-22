@@ -1,0 +1,102 @@
+[
+  {
+    "slug": "01-us-freelance-rate-calculator",
+    "title": "US Freelance Hourly Rate Calculator",
+    "kind": "post",
+    "labels": "Finance, Freelance, Calculators",
+    "source": "tools/us-freelance-rate-calculator.html",
+    "chars": 7198,
+    "has_script": true,
+    "has_slot3": true
+  },
+  {
+    "slug": "02-loan-mortgage-payment-calculator",
+    "title": "Loan & Mortgage Payment Calculator (USD/GBP/CAD/AUD)",
+    "kind": "post",
+    "labels": "Finance, Loans, Calculators",
+    "source": "tools/loan-mortgage-payment-calculator.html",
+    "chars": 7383,
+    "has_script": true,
+    "has_slot3": true
+  },
+  {
+    "slug": "03-subscription-cost-auditor",
+    "title": "Subscription Cost Auditor & Annual Savings Calculator",
+    "kind": "post",
+    "labels": "Finance, Savings, Tools",
+    "source": "tools/subscription-cost-auditor.html",
+    "chars": 8340,
+    "has_script": true,
+    "has_slot3": true
+  },
+  {
+    "slug": "04-compound-interest-wealth-calculator",
+    "title": "Compound Interest & Wealth Growth Calculator",
+    "kind": "post",
+    "labels": "Finance, Investing, Calculators",
+    "source": "tools/compound-interest-wealth-calculator.html",
+    "chars": 8268,
+    "has_script": true,
+    "has_slot3": true
+  },
+  {
+    "slug": "05-creator-rpm-income-estimator",
+    "title": "Creator RPM & Ad Revenue Estimator (YouTube/Blog/TikTok)",
+    "kind": "post",
+    "labels": "Creator, Finance, Calculators",
+    "source": "tools/creator-rpm-income-estimator.html",
+    "chars": 7521,
+    "has_script": true,
+    "has_slot3": true
+  },
+  {
+    "slug": "06-about-us",
+    "title": "About Us",
+    "kind": "page",
+    "labels": "",
+    "source": "pages/about-us.html",
+    "chars": 2262,
+    "has_script": false,
+    "has_slot3": false
+  },
+  {
+    "slug": "07-privacy-policy",
+    "title": "Privacy Policy",
+    "kind": "page",
+    "labels": "",
+    "source": "pages/privacy-policy.html",
+    "chars": 3214,
+    "has_script": false,
+    "has_slot3": false
+  },
+  {
+    "slug": "08-terms-of-use",
+    "title": "Terms of Use",
+    "kind": "page",
+    "labels": "",
+    "source": "pages/terms-of-use.html",
+    "chars": 2483,
+    "has_script": false,
+    "has_slot3": false
+  },
+  {
+    "slug": "09-disclaimer",
+    "title": "Disclaimer",
+    "kind": "page",
+    "labels": "",
+    "source": "pages/disclaimer.html",
+    "chars": 2357,
+    "has_script": false,
+    "has_slot3": false
+  },
+  {
+    "slug": "10-contact-us",
+    "title": "Contact Us",
+    "kind": "page",
+    "labels": "",
+    "source": "pages/contact-us.html",
+    "chars": 1817,
+    "has_script": false,
+    "has_slot3": false
+  }
+]

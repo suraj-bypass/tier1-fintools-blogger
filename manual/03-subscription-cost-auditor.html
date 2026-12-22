@@ -1,0 +1,100 @@
+<style>
+.ft{max-width:680px;margin:18px auto;padding:24px;border:1px solid #E2E8F0;border-radius:16px;background:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;color:#0F172A;box-sizing:border-box}
+.ft h2{margin:0 0 8px;font-size:24px;color:#0F172A}
+.ft p.lead{margin:0 0 18px;color:#475569;font-size:15.5px}
+.ft label{display:block;margin-bottom:14px;font-weight:600;font-size:15px}
+.ft input,.ft select{display:block;width:100%;min-height:50px;padding:11px 13px;font-size:16px;margin-top:6px;border:1.5px solid #CBD5E1;border-radius:10px;font-family:inherit;background:#fff;box-sizing:border-box}
+.ft input:focus,.ft select:focus{outline:3px solid rgba(37,99,235,.25);border-color:#2563EB}
+.ft .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ft button{width:100%;min-height:52px;background:#2563EB;color:#fff;border:0;border-radius:10px;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit}
+.ft button:hover{background:#1D4ED8}
+.ft .out{background:#EFF6FF;border:1px solid #BFDBFE;border-radius:12px;padding:18px;font-size:16px;margin-top:18px}
+.ft .out .big{font-size:26px;font-weight:800;color:#0F172A}
+.ft .out table{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}
+.ft .out th,.ft .out td{border:1px solid #DBEAFE;padding:8px 10px;text-align:left}
+.ft .out th{background:#DBEAFE}
+.ft .note{font-size:13.5px;color:#64748B;margin:14px 0 0}
+.ft .guide{margin-top:26px;font-size:15.5px;line-height:1.7;color:#334155}
+.ft .guide h3{color:#0F172A;font-size:19px;margin:22px 0 8px}
+.ft .guide h4{color:#0F172A;font-size:16.5px;margin:18px 0 6px}
+.ft .ad-slot{background:#F8FAFC;border:1px dashed #CBD5E1;border-radius:10px;min-height:250px;display:flex;align-items:center;justify-content:center;color:#94A3B8;font-size:13px;text-align:center;padding:10px;margin-top:18px;box-sizing:border-box}
+@media(max-width:560px){.ft{padding:18px}.ft .row{grid-template-columns:1fr}.ft .out .big{font-size:22px}}
+</style>
+<div class="ft">
+<h2>Subscription Cost Auditor — Find What Your Subscriptions Really Cost</h2>
+<p class="lead">Add up every streaming, SaaS and app subscription and see the annual and 5-year cost — plus what you save by cancelling the ones you barely use.</p>
+<div class="row">
+<label>Subscription name
+<input id="sb-name" type="text" placeholder="e.g. Netflix" value=""></label>
+<label>Monthly cost ($)
+<input id="sb-cost" type="number" inputmode="decimal" min="0" step="any" value="12.99"></label>
+</div>
+<button type="button" id="sb-add">Add subscription</button>
+<div id="sb-list" style="margin-top:18px"></div>
+<div id="sb-out" class="out" aria-live="polite"></div>
+<!-- ADSTERRA_SLOT_3_BELOW_RESULT_NATIVE -->
+<div class="ad-slot" data-slot="ADSTERRA_SLOT_3_BELOW_RESULT_NATIVE">Paste your Adsterra native ads code inside this div.</div>
+<p class="note">Add every recurring bill — streaming, music, cloud storage, SaaS, gym, apps. Tick a subscription to see what cancelling it saves. All data stays in your browser.</p>
+<div class="guide">
+<h3>The silent leak: how small subscriptions become thousands a year</h3>
+<p>A $9.99 streaming plan feels trivial. So does a $12.99 music app, a $19.99 cloud plan and a $29-a-month design tool. Add them up and the average US household now spends well over $200 a month on subscriptions — much of it on services barely used. This is called subscription creep, and it works because each charge is small, automatic, and easy to ignore. The fix is a regular audit: list every recurring charge, keep the ones you use weekly, and cancel or pause the rest. Many services offer a pause option that keeps your data while stopping the billing, and annual plans often cost 15–20% less than paying monthly for the tools you genuinely keep. In the UK, the same habit applies to TV licences, gym memberships and app subscriptions, while in the US and Canada it is streaming bundles, cloud storage and SaaS tools that quietly stack up. Run this audit every three months and set a calendar reminder for every free trial the day you start it — trials convert to paid plans by design. The five-year figure is the one that changes behaviour: a $50-a-month habit is $3,000 over five years, before any price rises. Cancel what you do not use, and put the saving straight into a savings account or debt payment the same day.</p>
+<h4>Frequently asked questions</h4>
+<p><strong>How much does the average person spend on subscriptions?</strong> US surveys put the average household at $200+ a month, and many people underestimate their own total by more than half.</p>
+<p><strong>Should I switch to annual billing?</strong> Only for services you use every week. Annual plans typically save 15–20%, but only if you will not cancel within the year.</p>
+<p><strong>What should I cancel first?</strong> Start with anything unused in the last 30 days, then duplicate services — two music apps, two cloud drives, three streamers you rotate between.</p>
+</div>
+</div>
+<script>
+function calcSubs(items) {
+  var monthly = 0;
+  (items || []).forEach(function(it){ monthly += (parseFloat(it.cost) || 0); });
+  return { monthly: monthly, annual: monthly * 12, fiveYear: monthly * 60 };
+}
+function calcSavings(items, cancelled) {
+  var saved = 0;
+  (items || []).forEach(function(it, i){ if (cancelled && cancelled[i]) { saved += (parseFloat(it.cost) || 0); } });
+  return { monthlySaved: saved, annualSaved: saved * 12, fiveYearSaved: saved * 60 };
+}
+if (typeof document !== "undefined" && document.getElementById) {
+  (function(){
+    var subs = [{name: "Netflix", cost: 15.49}, {name: "Spotify", cost: 11.99}, {name: "iCloud / Google One", cost: 9.99}];
+    function fmt(n){ return "$" + n.toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 2}); }
+    function render(){
+      var list = document.getElementById("sb-list"); list.innerHTML = "";
+      subs.forEach(function(s, i){
+        var row = document.createElement("div");
+        row.style.cssText = "display:flex;gap:8px;align-items:center;margin-bottom:8px";
+        row.innerHTML = "<input type='checkbox' class='sb-cancel' data-i='" + i + "' style='width:22px;height:22px;min-height:22px;margin:0' title='Tick to count as cancelled'>" +
+          "<span style='flex:1;font-weight:600'>" + s.name.replace(/</g, "&lt;") + " — " + fmt(s.cost) + "/mo</span>" +
+          "<button type='button' data-i='" + i + "' class='sb-del' style='width:auto;min-height:40px;padding:6px 12px;background:#DC2626'>Remove</button>";
+        list.appendChild(row);
+      });
+      list.querySelectorAll(".sb-del").forEach(function(b){ b.addEventListener("click", function(){ subs.splice(parseInt(b.getAttribute("data-i"), 10), 1); render(); }); });
+      list.querySelectorAll(".sb-cancel").forEach(function(c){ c.addEventListener("change", renderTotals); });
+      renderTotals();
+    }
+    function renderTotals(){
+      var cancelled = [];
+      document.querySelectorAll(".sb-cancel").forEach(function(c){ cancelled[parseInt(c.getAttribute("data-i"), 10)] = c.checked; });
+      var t = calcSubs(subs); var s = calcSavings(subs, cancelled);
+      document.getElementById("sb-out").innerHTML =
+        "Total monthly cost: <strong class=\"big\">" + fmt(t.monthly) + "/mo</strong>" +
+        "<table><tr><th>Period</th><th>Cost</th></tr>" +
+        "<tr><td>Annual cost</td><td><strong>" + fmt(t.annual) + "</strong></td></tr>" +
+        "<tr><td>5-year cost</td><td><strong>" + fmt(t.fiveYear) + "</strong></td></tr>" +
+        "<tr><td>If you cancel the ticked ones — saved per year</td><td><strong>" + fmt(s.annualSaved) + "</strong></td></tr>" +
+        "<tr><td>Saved over 5 years</td><td><strong>" + fmt(s.fiveYearSaved) + "</strong></td></tr></table>" +
+        "<p style='margin:10px 0 0;font-size:14px'>Tick the checkbox next to a subscription to see what cancelling it saves.</p>";
+    }
+    document.getElementById("sb-add").addEventListener("click", function(){
+      var name = document.getElementById("sb-name").value.trim() || "Subscription";
+      var cost = parseFloat(document.getElementById("sb-cost").value) || 0;
+      if (cost <= 0) { return; }
+      subs.push({name: name, cost: cost});
+      document.getElementById("sb-name").value = ""; document.getElementById("sb-cost").value = "";
+      render();
+    });
+    render();
+  })();
+}
+</script>
