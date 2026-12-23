@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Credit Card Payoff Calculator — Debt Avalanche Plan | FinTools Hub</title>
+<meta name="description" content="Pay off up to 5 credit cards faster with the debt avalanche method: see months to debt freedom, total interest, interest saved vs minimum payments only, and your payoff order.">
+
+<style>
+.ft{max-width:680px;margin:18px auto;padding:24px;border:1px solid #E2E8F0;border-radius:16px;background:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;color:#0F172A;box-sizing:border-box}
+.ft h2{margin:0 0 8px;font-size:24px;color:#0F172A}
+.ft p.lead{margin:0 0 18px;color:#475569;font-size:15.5px}
+.ft label{display:block;margin-bottom:14px;font-weight:600;font-size:15px}
+.ft input,.ft select{display:block;width:100%;min-height:50px;padding:11px 13px;font-size:16px;margin-top:6px;border:1.5px solid #CBD5E1;border-radius:10px;font-family:inherit;background:#fff;box-sizing:border-box}
+.ft input:focus,.ft select:focus{outline:3px solid rgba(37,99,235,.25);border-color:#2563EB}
+.ft .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ft .card{border:1px solid #E2E8F0;border-radius:12px;padding:14px;margin-bottom:12px;background:#F8FAFC}
+.ft .card h3{margin:0 0 8px;font-size:16px;color:#0F172A}
+.ft button{width:100%;min-height:52px;background:#2563EB;color:#fff;border:0;border-radius:10px;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit}
+.ft button:hover{background:#1D4ED8}
+.ft .out{background:#EFF6FF;border:1px solid #BFDBFE;border-radius:12px;padding:18px;font-size:16px;margin-top:18px}
+.ft .out .big{font-size:26px;font-weight:800;color:#0F172A}
+.ft .out table{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}
+.ft .out th,.ft .out td{border:1px solid #DBEAFE;padding:8px 10px;text-align:left}
+.ft .out th{background:#DBEAFE}
+.ft .out ol{margin:10px 0 0;padding-left:22px}
+.ft .note{font-size:13.5px;color:#64748B;margin:14px 0 0}
+.ft .guide{margin-top:26px;font-size:15.5px;line-height:1.7;color:#334155}
+.ft .guide h3{color:#0F172A;font-size:19px;margin:22px 0 8px}
+.ft .guide h4{color:#0F172A;font-size:16.5px;margin:18px 0 6px}
+.ft .ad-slot{background:#F8FAFC;border:1px dashed #CBD5E1;border-radius:10px;min-height:250px;display:flex;align-items:center;justify-content:center;color:#94A3B8;font-size:13px;text-align:center;padding:10px;margin-top:18px;box-sizing:border-box}
+@media(max-width:560px){.ft{padding:18px}.ft .row{grid-template-columns:1fr}.ft .out .big{font-size:22px}}
+</style>
+
+</head>
+<body>
+<div class="ft">
+<h2>Credit Card Payoff Calculator — Debt Avalanche Plan</h2>
+<p class="lead">Add up to 5 cards and see how fast the debt avalanche method — highest APR first — gets you to debt freedom, and how much interest it saves versus paying only the minimums.</p>
+<div class="card"><h3>Card 1</h3>
+<label>Card name<input id="cc-0-name" type="text" value="Card A — Chase"></label>
+<div class="row"><label>Balance (USD)<input id="cc-0-bal" type="number" inputmode="decimal" min="0" step="any" value="4500"></label>
+<label>APR (%)<input id="cc-0-apr" type="number" inputmode="decimal" min="0" step="any" value="24.99"></label></div>
+<label>Minimum monthly payment (USD)<input id="cc-0-min" type="number" inputmode="decimal" min="0" step="any" value="135"></label></div>
+<div class="card"><h3>Card 2</h3>
+<label>Card name<input id="cc-1-name" type="text" value="Card B — Amex"></label>
+<div class="row"><label>Balance (USD)<input id="cc-1-bal" type="number" inputmode="decimal" min="0" step="any" value="2800"></label>
+<label>APR (%)<input id="cc-1-apr" type="number" inputmode="decimal" min="0" step="any" value="19.99"></label></div>
+<label>Minimum monthly payment (USD)<input id="cc-1-min" type="number" inputmode="decimal" min="0" step="any" value="85"></label></div>
+<div class="card"><h3>Card 3</h3>
+<label>Card name<input id="cc-2-name" type="text" value=""></label>
+<div class="row"><label>Balance (USD)<input id="cc-2-bal" type="number" inputmode="decimal" min="0" step="any" value=""></label>
+<label>APR (%)<input id="cc-2-apr" type="number" inputmode="decimal" min="0" step="any" value=""></label></div>
+<label>Minimum monthly payment (USD)<input id="cc-2-min" type="number" inputmode="decimal" min="0" step="any" value=""></label></div>
+<div class="card"><h3>Card 4</h3>
+<label>Card name<input id="cc-3-name" type="text" value=""></label>
+<div class="row"><label>Balance (USD)<input id="cc-3-bal" type="number" inputmode="decimal" min="0" step="any" value=""></label>
+<label>APR (%)<input id="cc-3-apr" type="number" inputmode="decimal" min="0" step="any" value=""></label></div>
+<label>Minimum monthly payment (USD)<input id="cc-3-min" type="number" inputmode="decimal" min="0" step="any" value=""></label></div>
+<div class="card"><h3>Card 5</h3>
+<label>Card name<input id="cc-4-name" type="text" value=""></label>
+<div class="row"><label>Balance (USD)<input id="cc-4-bal" type="number" inputmode="decimal" min="0" step="any" value=""></label>
+<label>APR (%)<input id="cc-4-apr" type="number" inputmode="decimal" min="0" step="any" value=""></label></div>
+<label>Minimum monthly payment (USD)<input id="cc-4-min" type="number" inputmode="decimal" min="0" step="any" value=""></label></div>
+<label>Extra monthly payment (USD) — goes to the highest-APR card
+<input id="cc-extra" type="number" inputmode="decimal" min="0" step="any" value="150"></label>
+<button type="button" onclick="document.getElementById('cc-out').scrollIntoView()">Calculate my payoff plan</button>
+<div id="cc-out" class="out" aria-live="polite"></div>
+<!-- ADSTERRA_SLOT_3_BELOW_RESULT_NATIVE -->
+<div class="ad-slot ad-slot-3" data-slot="slot-3-native-banner"></div>
+<p class="note">Payment model: each card gets its minimum payment, but never less than that month's interest + 1% of the balance (the floor most US issuers use, so balances never grow). Extra payment goes to the highest-APR card; when a card is paid off, its payment rolls to the next. Simulated month by month (max 600 months). Estimate only — not financial advice.</p>
+<div class="guide">
+<h3>How the debt avalanche beats minimum payments</h3>
+<p>Paying only the minimum on a credit card is the most expensive way to carry debt. Minimums are usually 1–3% of the balance, so most of your payment goes to interest and the balance barely moves — a $5,000 balance at 20% APR can take over a decade to clear on minimums alone, costing thousands in interest. The debt avalanche fixes this with one rule: pay the minimum on every card, then throw every spare dollar at the highest-APR card first. Interest is charged as a percentage of the balance, so killing the most expensive debt first cuts the total interest fastest, even if that card is not your smallest balance. When that card hits zero, its whole payment — minimum plus extra — rolls to the next-highest APR card, and the snowball grows. The rival method, the debt snowball, attacks the smallest balance first for quick wins; it feels better, but it usually costs more interest. Whichever method you pick, two habits matter more than the maths: stop adding new charges while you pay down, and keep paying the same total every month even as cards disappear. If your minimums alone are larger than your budget, call your issuer — hardship programmes, a lower APR, or a balance transfer to a 0% card can cut the interest dramatically. A balance-transfer card with 0% APR for 12 to 18 months can also help, but only if you pay the balance off before the promotional rate ends and the transfer fee is less than the interest you save. Use this calculator to set a realistic extra payment, then automate it on payday so the plan runs itself.</p>
+<h4>Frequently asked questions</h4>
+<p><strong>What is the debt avalanche method?</strong> Pay the minimum on all cards, then put all extra money toward the highest-APR card first. When it is paid off, roll that payment to the next-highest APR card. It saves the most interest of any payoff order.</p>
+<p><strong>How much interest do I save versus minimums only?</strong> Usually thousands. On a $5,000 balance at 20% APR, a fixed $200 payment clears the debt in about 33 months with roughly $1,600 of interest — minimums only can take years longer and cost far more.</p>
+<p><strong>Should I choose avalanche or snowball?</strong> Avalanche wins on maths; snowball wins on motivation because small cards disappear fast. If you need quick wins to stay on track, snowball is fine — the best plan is the one you actually finish.</p>
+</div>
+</div>
+<script>
+function simulatePayoff(cards, extra) {
+  extra = parseFloat(extra) || 0; if (extra < 0) extra = 0;
+  var state = [];
+  cards.forEach(function(c, i){
+    var bal = parseFloat(c.balance) || 0, apr = parseFloat(c.apr) || 0, min = parseFloat(c.min) || 0;
+    if (bal > 0) state.push({name: (c.name && String(c.name).trim()) || ("Card " + (i + 1)), balance: bal, apr: apr, min: min, paidOffMonth: 0});
+  });
+  var totalInterest = 0, totalPaid = 0, month = 0;
+  var totalBalance = state.reduce(function(s, c){ return s + c.balance; }, 0);
+  while (state.some(function(c){ return c.balance > 0.00001; }) && month < 600) {
+    month++;
+    var remainingExtra = extra;
+    /* 1) accrue one month of interest on every open card */
+    state.forEach(function(c){
+      if (c.balance > 0.00001) { var intr = c.balance * (c.apr / 100) / 12; c.balance += intr; totalInterest += intr; c._intr = intr; }
+    });
+    /* 2) minimum payments: entered minimum, floored at interest + 1% of balance */
+    state.forEach(function(c){
+      if (c.balance > 0.00001) {
+        var floor = (c._intr || 0) + 0.01 * c.balance;
+        var pay = Math.max(c.min, floor);
+        pay = Math.min(pay, c.balance);
+        c.balance -= pay; totalPaid += pay;
+        if (c.balance <= 0.00001 && c.paidOffMonth === 0) { c.balance = 0; c.paidOffMonth = month; }
+      }
+    });
+    /* 3) extra payment to the highest-APR open card, rolling down the list */
+    var ordered = state.filter(function(c){ return c.balance > 0.00001; }).sort(function(a, b){ return b.apr - a.apr; });
+    for (var i = 0; i < ordered.length && remainingExtra > 0; i++) {
+      var c = ordered[i];
+      var pay = Math.min(remainingExtra, c.balance);
+      c.balance -= pay; totalPaid += pay; remainingExtra -= pay;
+      if (c.balance <= 0.00001 && c.paidOffMonth === 0) { c.balance = 0; c.paidOffMonth = month; }
+    }
+  }
+  var order = state.slice().sort(function(a, b){ return b.apr - a.apr; }).map(function(c){
+    return {name: c.name, apr: c.apr, paidOffMonth: c.paidOffMonth};
+  });
+  return {months: month, totalInterest: totalInterest, totalPaid: totalPaid, totalBalance: totalBalance, order: order, finished: !state.some(function(c){ return c.balance > 0.00001; })};
+}
+function calcPayoff(cards, extra) {
+  var withExtra = simulatePayoff(cards, extra);
+  var minOnly = simulatePayoff(cards, 0);
+  var payoffDate = null;
+  if (withExtra.finished && withExtra.months > 0) {
+    var d = new Date(); d.setMonth(d.getMonth() + withExtra.months);
+    payoffDate = ("0" + (d.getMonth() + 1)).slice(-2) + "/" + d.getFullYear();
+  }
+  return {months: withExtra.months, payoffDate: payoffDate, totalInterest: withExtra.totalInterest,
+    totalPaid: withExtra.totalPaid, totalBalance: withExtra.totalBalance, order: withExtra.order,
+    minOnlyMonths: minOnly.months, minOnlyInterest: minOnly.totalInterest,
+    interestSaved: Math.max(0, minOnly.totalInterest - withExtra.totalInterest), finished: withExtra.finished};
+}
+function fmtUsd(n){ return "$" + n.toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 2}); }
+if (typeof document !== "undefined" && document.getElementById) {
+  (function(){
+    function readCards(){
+      var cards = [];
+      for (var i = 0; i < 5; i++) {
+        cards.push({name: document.getElementById("cc-" + i + "-name").value,
+          balance: document.getElementById("cc-" + i + "-bal").value,
+          apr: document.getElementById("cc-" + i + "-apr").value,
+          min: document.getElementById("cc-" + i + "-min").value});
+      }
+      return cards;
+    }
+    function calc(){
+      var r = calcPayoff(readCards(), document.getElementById("cc-extra").value);
+      var orderHtml = r.order.map(function(o, i){
+        return "<li><strong>" + (i + 1) + ". " + o.name + "</strong> — " + o.apr.toFixed(2) + "% APR" + (o.paidOffMonth ? " — paid off in month " + o.paidOffMonth : "") + "</li>";
+      }).join("");
+      document.getElementById("cc-out").innerHTML =
+        (r.totalBalance > 0 ?
+          ("Months to debt freedom: <strong class=\"big\">" + r.months + " months" + (r.payoffDate ? " (" + r.payoffDate + ")" : "") + "</strong>" +
+          "<table><tr><th>Item</th><th>Amount</th></tr>" +
+          "<tr><td>Total card balances</td><td>" + fmtUsd(r.totalBalance) + "</td></tr>" +
+          "<tr><td>Total interest paid (avalanche plan)</td><td><strong>" + fmtUsd(r.totalInterest) + "</strong></td></tr>" +
+          "<tr><td>Total amount paid</td><td>" + fmtUsd(r.totalPaid) + "</td></tr>" +
+          "<tr><td>Months if you pay minimums only</td><td>" + r.minOnlyMonths + " months</td></tr>" +
+          "<tr><td>Interest if you pay minimums only</td><td>" + fmtUsd(r.minOnlyInterest) + "</td></tr>" +
+          "<tr><td>Interest saved vs minimums only</td><td><strong>" + fmtUsd(r.interestSaved) + "</strong></td></tr></table>" +
+          "<h4 style=\"margin:16px 0 4px\">Debt avalanche payoff order (highest APR first)</h4><ol>" + orderHtml + "</ol>" +
+          (r.finished ? "" : "<p style=\"color:#B91C1C\"><strong>Note:</strong> the plan does not finish within 600 months at these payments — increase the extra payment.</p>"))
+        : "Enter at least one card balance above to see your payoff plan.");
+    }
+    for (var i = 0; i < 5; i++) {
+      ["-name","-bal","-apr","-min"].forEach(function(sfx){
+        var el = document.getElementById("cc-" + i + sfx);
+        el.addEventListener("input", calc); el.addEventListener("change", calc);
+      });
+    }
+    document.getElementById("cc-extra").addEventListener("input", calc);
+    document.getElementById("cc-extra").addEventListener("change", calc);
+    calc();
+  })();
+}
+</script>
+</body>
+</html>

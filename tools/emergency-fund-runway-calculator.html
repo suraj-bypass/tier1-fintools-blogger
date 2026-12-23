@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emergency Fund &amp; Runway Calculator — How Many Months Covered? | FinTools Hub</title>
+<meta name="description" content="Work out your emergency fund goal, how many months your savings cover, your shortfall or surplus, and how long it takes to reach full coverage.">
+
+<style>
+.ft{max-width:680px;margin:18px auto;padding:24px;border:1px solid #E2E8F0;border-radius:16px;background:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;color:#0F172A;box-sizing:border-box}
+.ft h2{margin:0 0 8px;font-size:24px;color:#0F172A}
+.ft p.lead{margin:0 0 18px;color:#475569;font-size:15.5px}
+.ft label{display:block;margin-bottom:14px;font-weight:600;font-size:15px}
+.ft input,.ft select{display:block;width:100%;min-height:50px;padding:11px 13px;font-size:16px;margin-top:6px;border:1.5px solid #CBD5E1;border-radius:10px;font-family:inherit;background:#fff;box-sizing:border-box}
+.ft input:focus,.ft select:focus{outline:3px solid rgba(37,99,235,.25);border-color:#2563EB}
+.ft .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ft button{width:100%;min-height:52px;background:#2563EB;color:#fff;border:0;border-radius:10px;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit}
+.ft button:hover{background:#1D4ED8}
+.ft .out{background:#EFF6FF;border:1px solid #BFDBFE;border-radius:12px;padding:18px;font-size:16px;margin-top:18px}
+.ft .out .big{font-size:26px;font-weight:800;color:#0F172A}
+.ft .out table{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}
+.ft .out th,.ft .out td{border:1px solid #DBEAFE;padding:8px 10px;text-align:left}
+.ft .out th{background:#DBEAFE}
+.ft .note{font-size:13.5px;color:#64748B;margin:14px 0 0}
+.ft .guide{margin-top:26px;font-size:15.5px;line-height:1.7;color:#334155}
+.ft .guide h3{color:#0F172A;font-size:19px;margin:22px 0 8px}
+.ft .guide h4{color:#0F172A;font-size:16.5px;margin:18px 0 6px}
+.ft .ad-slot{background:#F8FAFC;border:1px dashed #CBD5E1;border-radius:10px;min-height:250px;display:flex;align-items:center;justify-content:center;color:#94A3B8;font-size:13px;text-align:center;padding:10px;margin-top:18px;box-sizing:border-box}
+@media(max-width:560px){.ft{padding:18px}.ft .row{grid-template-columns:1fr}.ft .out .big{font-size:22px}}
+</style>
+
+</head>
+<body>
+<div class="ft">
+<h2>Emergency Fund &amp; Runway Calculator</h2>
+<p class="lead">How many months could you survive without income? Enter your essential monthly expenses, your savings, and what you can set aside each month.</p>
+<p style="font-weight:700;margin:0 0 10px">Monthly essential expenses (USD)</p>
+<div class="row">
+<label>Housing (rent / mortgage)
+<input id="ef-housing" type="number" inputmode="decimal" min="0" step="any" value="1500"></label>
+<label>Food &amp; groceries
+<input id="ef-food" type="number" inputmode="decimal" min="0" step="any" value="600"></label>
+</div>
+<div class="row">
+<label>Utilities (power, water, internet, phone)
+<input id="ef-util" type="number" inputmode="decimal" min="0" step="any" value="250"></label>
+<label>Debt payments &amp; insurance
+<input id="ef-debt" type="number" inputmode="decimal" min="0" step="any" value="300"></label>
+</div>
+<label>Other essentials (transport, medicines, basics)
+<input id="ef-other" type="number" inputmode="decimal" min="0" step="any" value="350"></label>
+<div class="row">
+<label>Target coverage
+<select id="ef-target"><option value="3">3 months</option><option value="6" selected>6 months</option><option value="9">9 months</option><option value="12">12 months</option></select></label>
+<label>Current liquid savings (USD)
+<input id="ef-savings" type="number" inputmode="decimal" min="0" step="any" value="5000"></label>
+</div>
+<label>Monthly savings contribution (USD)
+<input id="ef-contrib" type="number" inputmode="decimal" min="0" step="any" value="500"></label>
+<button type="button" onclick="document.getElementById('ef-out').scrollIntoView()">Calculate my runway</button>
+<div id="ef-out" class="out" aria-live="polite"></div>
+<!-- ADSTERRA_SLOT_3_BELOW_RESULT_NATIVE -->
+<div class="ad-slot ad-slot-3" data-slot="slot-3-native-banner"></div>
+<p class="note">Runway = current savings ÷ monthly essential expenses. Only essential spending counts — eating out, streaming and holidays are cut in a real emergency. Keep the fund in a liquid high-yield savings account, not invested. Estimate only — not financial advice.</p>
+<div class="guide">
+<h3>How big should your emergency fund be?</h3>
+<p>An emergency fund is not savings for a holiday — it is the money that keeps a broken car or a lost job from becoming a debt spiral. The standard target is 3 to 6 months of essential expenses: 3 months if you have a stable job, two incomes, or a strong safety net, and 6 to 12 months if you are self-employed, the only earner, or in an industry with long hiring cycles. Essential expenses are the bills that do not stop — housing, food, utilities, insurance and minimum debt payments — not your full lifestyle spending, because in a real emergency you cut the extras. The most important number here is not the target but your runway: how many months your current savings actually cover. One month of runway is better than none, but it is fragile, and the jump from one month to three is the most valuable step you will ever take. Build it in a high-yield savings account where the money is reachable in a day but not in your daily spending account, and automate the transfer for the day after payday so willpower never gets a vote. If your shortfall feels huge, shrink the goal: aim for $1,000 first, then one month, then three. Revisit the fund once a year or whenever your rent or income changes, and top it back up after every withdrawal — a fund you never refill is a fund you only had once. And if your employer offers payroll deduction into a separate savings account, use it, because money you never see is money you never spend.</p>
+<h4>Frequently asked questions</h4>
+<p><strong>How many months of expenses should I save?</strong> 3 months is the minimum for stable jobs; 6 months is the standard advice; 9–12 months suits freelancers, single earners and anyone with irregular income.</p>
+<p><strong>Where should I keep my emergency fund?</strong> In a liquid high-yield savings account — accessible within a day, earning interest, and separate from your everyday spending money. Never invest it in stocks.</p>
+<p><strong>What counts as an emergency?</strong> Job loss, a major car repair, an urgent medical bill, or a broken essential appliance. A sale, a holiday or a new phone does not count — that is what a separate sinking fund is for.</p>
+</div>
+</div>
+<script>
+function calcEmergencyFund(expenses, targetMonths, savings, contribution) {
+  var monthly = 0;
+  ["housing","food","utilities","debt","other"].forEach(function(k){
+    var v = parseFloat(expenses[k]) || 0; if (v < 0) v = 0; monthly += v;
+  });
+  targetMonths = parseFloat(targetMonths) || 0; if (targetMonths < 0) targetMonths = 0;
+  savings = parseFloat(savings) || 0; if (savings < 0) savings = 0;
+  contribution = parseFloat(contribution) || 0; if (contribution < 0) contribution = 0;
+  var goal = monthly * targetMonths;
+  var runway = monthly > 0 ? savings / monthly : 0;
+  var shortfall = Math.max(0, goal - savings);
+  var surplus = Math.max(0, savings - goal);
+  var monthsToTarget = null;
+  if (shortfall <= 0) monthsToTarget = 0;
+  else if (contribution > 0) monthsToTarget = shortfall / contribution;
+  return {monthlyTotal: monthly, goal: goal, runway: runway, shortfall: shortfall,
+    surplus: surplus, monthsToTarget: monthsToTarget, targetMonths: targetMonths};
+}
+function fmtUsd(n){ return "$" + n.toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 2}); }
+if (typeof document !== "undefined" && document.getElementById) {
+  (function(){
+    function calc(){
+      var r = calcEmergencyFund({
+        housing: document.getElementById("ef-housing").value, food: document.getElementById("ef-food").value,
+        utilities: document.getElementById("ef-util").value, debt: document.getElementById("ef-debt").value,
+        other: document.getElementById("ef-other").value},
+        document.getElementById("ef-target").value, document.getElementById("ef-savings").value,
+        document.getElementById("ef-contrib").value);
+      var monthsText = r.monthsToTarget === null ? "Never at the current monthly contribution — increase it to reach the target."
+        : (r.monthsToTarget === 0 ? "Target already reached." : r.monthsToTarget.toFixed(1) + " months");
+      document.getElementById("ef-out").innerHTML =
+        "Your current runway: <strong class=\"big\">" + r.runway.toFixed(1) + " months</strong>" +
+        "<table><tr><th>Item</th><th>Amount</th></tr>" +
+        "<tr><td>Monthly essential expenses</td><td>" + fmtUsd(r.monthlyTotal) + "</td></tr>" +
+        "<tr><td>Target emergency fund (" + r.targetMonths + " months)</td><td><strong>" + fmtUsd(r.goal) + "</strong></td></tr>" +
+        "<tr><td>Current runway</td><td>" + r.runway.toFixed(1) + " months</td></tr>" +
+        "<tr><td>Remaining shortfall</td><td>" + fmtUsd(r.shortfall) + "</td></tr>" +
+        "<tr><td>Surplus above target</td><td>" + fmtUsd(r.surplus) + "</td></tr>" +
+        "<tr><td>Months needed to reach target</td><td><strong>" + monthsText + "</strong></td></tr></table>";
+    }
+    ["ef-housing","ef-food","ef-util","ef-debt","ef-other","ef-target","ef-savings","ef-contrib"].forEach(function(id){ document.getElementById(id).addEventListener("input", calc); document.getElementById(id).addEventListener("change", calc); });
+    calc();
+  })();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Car Loan vs Lease Calculator — Buy or Lease? | FinTools Hub</title>
+<meta name="description" content="Compare buying vs leasing a car over 3 and 5 years: total out-of-pocket cost, retained equity, and a clear buy vs lease recommendation.">
+
+<style>
+.ft{max-width:680px;margin:18px auto;padding:24px;border:1px solid #E2E8F0;border-radius:16px;background:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;color:#0F172A;box-sizing:border-box}
+.ft h2{margin:0 0 8px;font-size:24px;color:#0F172A}
+.ft p.lead{margin:0 0 18px;color:#475569;font-size:15.5px}
+.ft label{display:block;margin-bottom:14px;font-weight:600;font-size:15px}
+.ft input,.ft select{display:block;width:100%;min-height:50px;padding:11px 13px;font-size:16px;margin-top:6px;border:1.5px solid #CBD5E1;border-radius:10px;font-family:inherit;background:#fff;box-sizing:border-box}
+.ft input:focus,.ft select:focus{outline:3px solid rgba(37,99,235,.25);border-color:#2563EB}
+.ft .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ft .sect{font-size:17px;font-weight:800;color:#0F172A;margin:20px 0 4px}
+.ft button{width:100%;min-height:52px;background:#2563EB;color:#fff;border:0;border-radius:10px;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit}
+.ft button:hover{background:#1D4ED8}
+.ft .out{background:#EFF6FF;border:1px solid #BFDBFE;border-radius:12px;padding:18px;font-size:16px;margin-top:18px}
+.ft .out .big{font-size:26px;font-weight:800;color:#0F172A}
+.ft .out table{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}
+.ft .out th,.ft .out td{border:1px solid #DBEAFE;padding:8px 10px;text-align:left}
+.ft .out th{background:#DBEAFE}
+.ft .note{font-size:13.5px;color:#64748B;margin:14px 0 0}
+.ft .guide{margin-top:26px;font-size:15.5px;line-height:1.7;color:#334155}
+.ft .guide h3{color:#0F172A;font-size:19px;margin:22px 0 8px}
+.ft .guide h4{color:#0F172A;font-size:16.5px;margin:18px 0 6px}
+.ft .ad-slot{background:#F8FAFC;border:1px dashed #CBD5E1;border-radius:10px;min-height:250px;display:flex;align-items:center;justify-content:center;color:#94A3B8;font-size:13px;text-align:center;padding:10px;margin-top:18px;box-sizing:border-box}
+@media(max-width:560px){.ft{padding:18px}.ft .row{grid-template-columns:1fr}.ft .out .big{font-size:22px}}
+</style>
+
+</head>
+<body>
+<div class="ft">
+<h2>Car Loan vs Lease Calculator — Buy or Lease?</h2>
+<p class="lead">Compare buying with a loan against leasing over 3 and 5 years: total cash out of your pocket, the equity you keep if you buy, and a clear recommendation.</p>
+<div class="row">
+<label>Vehicle price (USD)
+<input id="cl-price" type="number" inputmode="decimal" min="0" step="any" value="35000"></label>
+<label>Down payment (USD)
+<input id="cl-down" type="number" inputmode="decimal" min="0" step="any" value="3500"></label>
+</div>
+<label>Sales tax (% of vehicle price)
+<input id="cl-tax" type="number" inputmode="decimal" min="0" step="any" value="6"></label>
+<p class="sect">Buying — loan</p>
+<div class="row">
+<label>Loan APR (%)
+<input id="cl-apr" type="number" inputmode="decimal" min="0" step="any" value="6.5"></label>
+<label>Loan term (months)
+<input id="cl-term" type="number" inputmode="decimal" min="0" step="any" value="60"></label>
+</div>
+<p class="sect">Leasing</p>
+<div class="row">
+<label>Lease monthly payment (USD)
+<input id="cl-lease" type="number" inputmode="decimal" min="0" step="any" value="399"></label>
+<label>Lease term (months)
+<input id="cl-lterm" type="number" inputmode="decimal" min="0" step="any" value="36"></label>
+</div>
+<div class="row">
+<label>Acquisition fee (USD)
+<input id="cl-fee" type="number" inputmode="decimal" min="0" step="any" value="650"></label>
+<label>Estimated residual value (USD)
+<input id="cl-residual" type="number" inputmode="decimal" min="0" step="any" value="19000"></label>
+</div>
+<button type="button" onclick="document.getElementById('cl-out').scrollIntoView()">Compare buy vs lease</button>
+<div id="cl-out" class="out" aria-live="polite"></div>
+<!-- ADSTERRA_SLOT_3_BELOW_RESULT_NATIVE -->
+<div class="ad-slot ad-slot-3" data-slot="slot-3-native-banner"></div>
+<p class="note">Assumptions: loan is standard amortisation on (price − down payment + sales tax on price). Vehicle value falls in a straight line from price to the residual value over the lease term, then 5% of the residual per year after that. If a lease term is shorter than the horizon, a second lease at the same monthly payment is assumed for the remaining months (one acquisition fee only). Insurance, maintenance, mileage overage and end-of-lease fees are not included. Estimate only — not financial advice.</p>
+<div class="guide">
+<h3>Buy vs lease: what the monthly payment hides</h3>
+<p>Leasing almost always looks cheaper per month, because you only pay for the depreciation during the lease, not the whole car — but the monthly payment is only half the story. When you buy, every payment builds equity: after five years you own a car still worth thousands, and that equity is real money back in your pocket. When you lease, you hand the car back and own nothing, then you start paying again. This calculator compares the two honestly over 3 and 5 years by looking at net cost — total cash out, minus the equity you keep if you buy — rather than the monthly payment alone. Buying usually wins if you keep the car well past the loan term, drive a lot of miles, or want to modify or sell the car freely. Leasing usually wins if you want a new car every three years, drive under the mileage cap (typically 10,000–12,000 miles a year), and value warranty cover and predictable payments over ownership. Watch the lease traps: excess-mileage charges, wear-and-tear fees at return, and the acquisition and disposition fees that rarely appear in the advertised payment. Also remember that a lease quote assumes top-tier credit, while loan APRs vary widely by credit score. As a rule of thumb, if the 5-year net cost of buying is lower, buy — and if you lease, never put a large down payment on a lease, because that money is gone if the car is written off early. Finally, remember that cars are depreciating assets: the cheapest car that safely meets your needs is usually the best financial choice, whether you buy it or lease it.</p>
+<h4>Frequently asked questions</h4>
+<p><strong>Is leasing always cheaper than buying?</strong> No — leasing is usually cheaper per month, but over 5 years buying often wins on net cost because you keep the car's remaining value as equity. Compare net cost, not the monthly payment.</p>
+<p><strong>What is a residual value?</strong> The leasing company's estimate of what the car will be worth at the end of the lease. A higher residual means lower lease payments, because you are only paying for the value the car loses.</p>
+<p><strong>What happens if I drive more miles than the lease allows?</strong> You pay an excess-mileage charge, typically $0.15–$0.30 per mile, which can add thousands at return. High-mileage drivers are usually better off buying.</p>
+</div>
+</div>
+<script>
+function loanPayment(principal, annualRate, months) {
+  principal = parseFloat(principal) || 0; annualRate = parseFloat(annualRate) || 0; months = parseFloat(months) || 0;
+  if (months <= 0 || principal <= 0) return 0;
+  var r = annualRate / 100 / 12;
+  return r > 0 ? principal * r * Math.pow(1 + r, months) / (Math.pow(1 + r, months) - 1) : principal / months;
+}
+function loanBalance(principal, annualRate, months, paid) {
+  principal = parseFloat(principal) || 0; annualRate = parseFloat(annualRate) || 0;
+  months = parseFloat(months) || 0; paid = parseFloat(paid) || 0;
+  if (paid >= months || principal <= 0) return 0;
+  var r = annualRate / 100 / 12;
+  var pmt = loanPayment(principal, annualRate, months);
+  if (r <= 0) return Math.max(0, principal - pmt * paid);
+  return Math.max(0, principal * Math.pow(1 + r, paid) - pmt * (Math.pow(1 + r, paid) - 1) / r);
+}
+function vehicleValue(price, residual, leaseTerm, t) {
+  price = parseFloat(price) || 0; residual = parseFloat(residual) || 0; leaseTerm = parseFloat(leaseTerm) || 0;
+  t = parseFloat(t) || 0;
+  if (leaseTerm > 0 && t <= leaseTerm) return price - (price - residual) * (t / leaseTerm);
+  var yearsAfter = leaseTerm > 0 ? (t - leaseTerm) / 12 : t / 12;
+  return Math.max(0, residual * (1 - 0.05 * yearsAfter));
+}
+function calcBuyVsLease(p) {
+  var price = parseFloat(p.price) || 0, down = parseFloat(p.down) || 0, taxPct = parseFloat(p.taxPct) || 0;
+  var apr = parseFloat(p.apr) || 0, loanTerm = parseFloat(p.loanTerm) || 0;
+  var leaseMonthly = parseFloat(p.leaseMonthly) || 0, leaseTerm = parseFloat(p.leaseTerm) || 0;
+  var fee = parseFloat(p.fee) || 0, residual = parseFloat(p.residual) || 0;
+  var tax = price * taxPct / 100;
+  var loanPrincipal = Math.max(0, price - down + tax);
+  var monthly = loanPayment(loanPrincipal, apr, loanTerm);
+  function horizon(h) {
+    var paidMonths = Math.min(h, loanTerm);
+    var buyCost = down + tax + monthly * paidMonths;
+    var balance = loanBalance(loanPrincipal, apr, loanTerm, paidMonths);
+    var value = vehicleValue(price, residual, leaseTerm, h);
+    var equity = Math.max(0, value - balance);
+    var leaseCost = fee + leaseMonthly * h;
+    return {months: h, buyCost: buyCost, buyEquity: equity, buyNet: buyCost - equity,
+      leaseCost: leaseCost, vehicleValue: value, loanBalance: balance};
+  }
+  var h3 = horizon(36), h5 = horizon(60);
+  var diff5 = h5.leaseCost - h5.buyNet;
+  var recommendation = diff5 > 0
+    ? "Buying wins over 5 years: its net cost is " + "$" + Math.abs(diff5).toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 2}) + " lower than leasing, and you keep $" + h5.buyEquity.toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 2}) + " of equity."
+    : "Leasing wins over 5 years on pure cash: it costs " + "$" + Math.abs(diff5).toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 2}) + " less than buying net of equity — but you own nothing at the end, while buying leaves $" + h5.buyEquity.toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 2}) + " of equity.";
+  return {loanPrincipal: loanPrincipal, tax: tax, monthlyPayment: monthly, h3: h3, h5: h5, recommendation: recommendation};
+}
+function fmtUsd(n){ return "$" + n.toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 2}); }
+if (typeof document !== "undefined" && document.getElementById) {
+  (function(){
+    function calc(){
+      var r = calcBuyVsLease({
+        price: document.getElementById("cl-price").value, down: document.getElementById("cl-down").value,
+        taxPct: document.getElementById("cl-tax").value, apr: document.getElementById("cl-apr").value,
+        loanTerm: document.getElementById("cl-term").value, leaseMonthly: document.getElementById("cl-lease").value,
+        leaseTerm: document.getElementById("cl-lterm").value, fee: document.getElementById("cl-fee").value,
+        residual: document.getElementById("cl-residual").value});
+      function row(h){
+        return "<tr><td><strong>" + h.months / 12 + "-year total out of pocket</strong></td><td>" + fmtUsd(h.buyCost) + "</td><td>" + fmtUsd(h.leaseCost) + "</td></tr>" +
+          "<tr><td>Retained equity if you buy (value − loan balance)</td><td>" + fmtUsd(h.buyEquity) + "</td><td>—</td></tr>" +
+          "<tr><td><strong>Net cost (out of pocket − equity)</strong></td><td><strong>" + fmtUsd(h.buyNet) + "</strong></td><td><strong>" + fmtUsd(h.leaseCost) + "</strong></td></tr>";
+      }
+      document.getElementById("cl-out").innerHTML =
+        "Monthly loan payment if you buy: <strong class=\"big\">" + fmtUsd(r.monthlyPayment) + "</strong>" +
+        "<table><tr><th>Item</th><th>Buy</th><th>Lease</th></tr>" +
+        "<tr><td>Amount financed (price − down + tax)</td><td>" + fmtUsd(r.loanPrincipal) + "</td><td>—</td></tr>" +
+        "<tr><td>Lease payment</td><td>—</td><td>" + fmtUsd(parseFloat(document.getElementById("cl-lease").value) || 0) + "/mo</td></tr>" +
+        row(r.h3) + row(r.h5) + "</table>" +
+        "<p style=\"margin-top:14px\"><strong>Recommendation: </strong>" + r.recommendation + "</p>";
+    }
+    ["cl-price","cl-down","cl-tax","cl-apr","cl-term","cl-lease","cl-lterm","cl-fee","cl-residual"].forEach(function(id){ document.getElementById(id).addEventListener("input", calc); document.getElementById(id).addEventListener("change", calc); });
+    calc();
+  })();
+}
+</script>
+</body>
+</html>

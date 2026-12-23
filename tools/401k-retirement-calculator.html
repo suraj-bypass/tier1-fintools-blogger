@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>401(k) Retirement Calculator — Projected Balance &amp; 4% Rule | FinTools Hub</title>
+<meta name="description" content="Project your 401(k) balance at retirement: your contributions, employer match and investment growth, plus a monthly drawdown estimate using the 4% rule.">
+
+<style>
+.ft{max-width:680px;margin:18px auto;padding:24px;border:1px solid #E2E8F0;border-radius:16px;background:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;color:#0F172A;box-sizing:border-box}
+.ft h2{margin:0 0 8px;font-size:24px;color:#0F172A}
+.ft p.lead{margin:0 0 18px;color:#475569;font-size:15.5px}
+.ft label{display:block;margin-bottom:14px;font-weight:600;font-size:15px}
+.ft input,.ft select{display:block;width:100%;min-height:50px;padding:11px 13px;font-size:16px;margin-top:6px;border:1.5px solid #CBD5E1;border-radius:10px;font-family:inherit;background:#fff;box-sizing:border-box}
+.ft input:focus,.ft select:focus{outline:3px solid rgba(37,99,235,.25);border-color:#2563EB}
+.ft .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ft button{width:100%;min-height:52px;background:#2563EB;color:#fff;border:0;border-radius:10px;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit}
+.ft button:hover{background:#1D4ED8}
+.ft .out{background:#EFF6FF;border:1px solid #BFDBFE;border-radius:12px;padding:18px;font-size:16px;margin-top:18px}
+.ft .out .big{font-size:26px;font-weight:800;color:#0F172A}
+.ft .out table{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}
+.ft .out th,.ft .out td{border:1px solid #DBEAFE;padding:8px 10px;text-align:left}
+.ft .out th{background:#DBEAFE}
+.ft .note{font-size:13.5px;color:#64748B;margin:14px 0 0}
+.ft .guide{margin-top:26px;font-size:15.5px;line-height:1.7;color:#334155}
+.ft .guide h3{color:#0F172A;font-size:19px;margin:22px 0 8px}
+.ft .guide h4{color:#0F172A;font-size:16.5px;margin:18px 0 6px}
+.ft .ad-slot{background:#F8FAFC;border:1px dashed #CBD5E1;border-radius:10px;min-height:250px;display:flex;align-items:center;justify-content:center;color:#94A3B8;font-size:13px;text-align:center;padding:10px;margin-top:18px;box-sizing:border-box}
+@media(max-width:560px){.ft{padding:18px}.ft .row{grid-template-columns:1fr}.ft .out .big{font-size:22px}}
+</style>
+
+</head>
+<body>
+<div class="ft">
+<h2>401(k) Retirement Calculator</h2>
+<p class="lead">Project your 401(k) balance at retirement — your contributions, your employer's match, and investment growth — plus a monthly income estimate using the 4% rule.</p>
+<div class="row">
+<label>Current age
+<input id="rk-age" type="number" inputmode="decimal" min="0" step="any" value="30"></label>
+<label>Target retirement age
+<input id="rk-retire" type="number" inputmode="decimal" min="0" step="any" value="65"></label>
+</div>
+<div class="row">
+<label>Current 401(k) balance (USD)
+<input id="rk-bal" type="number" inputmode="decimal" min="0" step="any" value="25000"></label>
+<label>Annual salary (USD)
+<input id="rk-salary" type="number" inputmode="decimal" min="0" step="any" value="80000"></label>
+</div>
+<div class="row">
+<label>Your contribution (% of salary)
+<input id="rk-contrib" type="number" inputmode="decimal" min="0" step="any" value="10"></label>
+<label>Employer match (% of your contribution)
+<input id="rk-match" type="number" inputmode="decimal" min="0" step="any" value="50"></label>
+</div>
+<div class="row">
+<label>Employer match cap (% of salary)
+<input id="rk-cap" type="number" inputmode="decimal" min="0" step="any" value="6"></label>
+<label>Expected annual return (%)
+<input id="rk-return" type="number" inputmode="decimal" min="0" step="any" value="7"></label>
+</div>
+<button type="button" onclick="document.getElementById('rk-out').scrollIntoView()">Project my retirement</button>
+<div id="rk-out" class="out" aria-live="polite"></div>
+<!-- ADSTERRA_SLOT_3_BELOW_RESULT_NATIVE -->
+<div class="ad-slot ad-slot-3" data-slot="slot-3-native-banner"></div>
+<p class="note">Compounding is annual, with contributions added at the end of each year. Salary is held flat (no raises or inflation) to keep the projection conservative. The employer match applies to your contributions up to the cap: match = match % × min(your contribution %, cap %) × salary. The 4% rule estimates a sustainable annual withdrawal of 4% of the final balance. Estimate only — not investment or financial advice.</p>
+<div class="guide">
+<h3>How a 401(k) grows — and why the match matters most</h3>
+<p>A 401(k) grows from three sources, and over a long career the smallest one at the start becomes the biggest at the end: your contributions, your employer's match, and investment growth. Growth does the heavy lifting because of compounding — money earned this year earns money next year, and the curve bends upward sharply after twenty years. That is why starting early beats contributing more later: ten extra years of compounding can be worth more than doubling your contribution rate. The employer match is the single best deal in personal finance — it is an instant, guaranteed return on your money, often 50% or 100% on the first few percent of salary. If your employer matches 50% up to 6% of salary, contributing at least 6% captures the full match; contributing less leaves free money on the table. The 4% rule is a simple way to turn a final balance into income: withdraw 4% in the first year of retirement and adjust for inflation after that, and the money has historically lasted 30 years. On a $1.7 million balance that is about $68,000 a year, or roughly $5,700 a month before tax. Remember these projections are in today's dollars only if your return beats inflation — at 7% nominal growth with 3% inflation, the real return is closer to 4%. Increase your contribution by 1% every time you get a raise, keep fees low with index funds, and never cash out a 401(k) when changing jobs — roll it over instead.</p>
+<h4>Frequently asked questions</h4>
+<p><strong>How much should I contribute to my 401(k)?</strong> At minimum, enough to get the full employer match — that is free money. A common target is 15% of salary including the match, rising toward 20% as your pay grows.</p>
+<p><strong>What is the 4% rule?</strong> A rule of thumb that you can safely withdraw 4% of your retirement balance in the first year, then adjust for inflation each year, with the money historically lasting about 30 years.</p>
+<p><strong>Is 7% a realistic return?</strong> US stocks have returned about 10% a year before inflation over the long run, so 7% is a reasonable planning figure for a diversified stock-heavy portfolio — but returns vary year to year and are never guaranteed.</p>
+</div>
+</div>
+<script>
+function calc401k(age, retireAge, balance, salary, contribPct, matchPct, matchCapPct, returnPct) {
+  age = parseFloat(age) || 0; retireAge = parseFloat(retireAge) || 0;
+  balance = parseFloat(balance) || 0; if (balance < 0) balance = 0;
+  salary = parseFloat(salary) || 0; if (salary < 0) salary = 0;
+  contribPct = parseFloat(contribPct) || 0; if (contribPct < 0) contribPct = 0;
+  matchPct = parseFloat(matchPct) || 0; if (matchPct < 0) matchPct = 0;
+  matchCapPct = parseFloat(matchCapPct) || 0; if (matchCapPct < 0) matchCapPct = 0;
+  returnPct = parseFloat(returnPct) || 0;
+  var years = Math.max(0, Math.floor(retireAge - age));
+  var annualPersonal = salary * contribPct / 100;
+  var matchedBase = Math.min(contribPct, matchCapPct) * salary / 100;
+  var annualMatch = matchedBase * matchPct / 100;
+  var annualTotal = annualPersonal + annualMatch;
+  var bal = balance, personal = 0, match = 0;
+  for (var y = 0; y < years; y++) {
+    bal = bal * (1 + returnPct / 100) + annualTotal; /* contributions at year end */
+    personal += annualPersonal; match += annualMatch;
+  }
+  var growth = bal - balance - personal - match;
+  var annualDrawdown = bal * 0.04;
+  return {years: years, projected: bal, personal: personal, match: match, growth: growth,
+    annualPersonal: annualPersonal, annualMatch: annualMatch, annualTotal: annualTotal,
+    annualDrawdown: annualDrawdown, monthlyDrawdown: annualDrawdown / 12};
+}
+function fmtUsd(n){ return "$" + n.toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 2}); }
+if (typeof document !== "undefined" && document.getElementById) {
+  (function(){
+    function calc(){
+      var r = calc401k(document.getElementById("rk-age").value, document.getElementById("rk-retire").value,
+        document.getElementById("rk-bal").value, document.getElementById("rk-salary").value,
+        document.getElementById("rk-contrib").value, document.getElementById("rk-match").value,
+        document.getElementById("rk-cap").value, document.getElementById("rk-return").value);
+      document.getElementById("rk-out").innerHTML =
+        "Projected balance at retirement: <strong class=\"big\">" + fmtUsd(r.projected) + "</strong>" +
+        "<table><tr><th>Item</th><th>Amount</th></tr>" +
+        "<tr><td>Years until retirement</td><td>" + r.years + "</td></tr>" +
+        "<tr><td>Your contributions (" + fmtUsd(r.annualPersonal) + "/yr)</td><td>" + fmtUsd(r.personal) + "</td></tr>" +
+        "<tr><td>Employer match (" + fmtUsd(r.annualMatch) + "/yr)</td><td>" + fmtUsd(r.match) + "</td></tr>" +
+        "<tr><td>Investment growth</td><td><strong>" + fmtUsd(r.growth) + "</strong></td></tr>" +
+        "<tr><td>Total contributed (you + employer)</td><td>" + fmtUsd(r.personal + r.match) + "</td></tr>" +
+        "<tr><td>Estimated annual drawdown (4% rule)</td><td>" + fmtUsd(r.annualDrawdown) + "</td></tr>" +
+        "<tr><td>Estimated monthly drawdown (4% rule)</td><td><strong>" + fmtUsd(r.monthlyDrawdown) + "</strong></td></tr></table>";
+    }
+    ["rk-age","rk-retire","rk-bal","rk-salary","rk-contrib","rk-match","rk-cap","rk-return"].forEach(function(id){ document.getElementById(id).addEventListener("input", calc); document.getElementById(id).addEventListener("change", calc); });
+    calc();
+  })();
+}
+</script>
+</body>
+</html>

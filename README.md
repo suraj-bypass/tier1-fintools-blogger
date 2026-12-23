@@ -14,6 +14,11 @@ CSS/JS, system fonts, no external libraries. All calculations run in the browser
 | `tools/subscription-cost-auditor.html` | Subscription cost auditor (annual + 5-year) |
 | `tools/compound-interest-wealth-calculator.html` | Compound interest calculator (inflation toggle, year-by-year table) |
 | `tools/creator-rpm-income-estimator.html` | Creator RPM income estimator (YouTube/Blog/TikTok) |
+| `tools/us-paycheck-tax-calculator.html` | US paycheck & tax calculator (2025 federal + FICA + estimated state tax, all 50 states + DC) |
+| `tools/credit-card-payoff-calculator.html` | Credit card payoff calculator (debt avalanche, up to 5 cards) |
+| `tools/car-loan-vs-lease-calculator.html` | Car loan vs lease calculator (3- and 5-year net cost, equity, recommendation) |
+| `tools/401k-retirement-calculator.html` | 401(k) retirement calculator (contributions + match + growth, 4% rule drawdown) |
+| `tools/emergency-fund-runway-calculator.html` | Emergency fund & runway calculator (months covered, shortfall, time to target) |
 | `pages/about-us.html` | About Us page |
 | `pages/privacy-policy.html` | Privacy Policy (Adsterra/cookie disclosure) |
 | `pages/terms-of-use.html` | Terms of Use |
