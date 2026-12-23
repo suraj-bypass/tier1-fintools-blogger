@@ -22,7 +22,7 @@ img{max-width:100%;height:auto}
 .skip-link:focus{left:0}
 #navbar-iframe{display:none!important}
 .site-header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 2px 12px rgba(15,23,42,.06)}
-.header-in{display:flex;align-items:center;gap:16px;min-height:64px;padding-top:8px;padding-bottom:8px}
+.header-in{display:flex;align-items:center;gap:16px;min-height:56px;padding-top:6px;padding-bottom:6px}
 .brand{display:flex;align-items:center;gap:11px;color:var(--ink);font-weight:800;font-size:21px;letter-spacing:-.02em;white-space:nowrap}
 .brand:hover{text-decoration:none}
 .brand-mark{width:38px;height:38px;border-radius:10px;flex:0 0 38px;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:900}
@@ -32,12 +32,22 @@ img{max-width:100%;height:auto}
 .main-nav a{display:block;color:var(--ink);font-size:15px;font-weight:600;padding:9px 13px;border-radius:9px;min-height:44px;line-height:26px}
 .main-nav a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
 .nav-toggle{display:none;margin-left:auto;background:var(--accent-soft);color:var(--ink);border:1px solid var(--line);border-radius:9px;min-width:46px;min-height:46px;font-size:20px;cursor:pointer}
-.ad-slot{background:#F1F5F9;border:1px dashed #CBD5E1;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#94A3B8;font-size:13px;text-align:center;padding:8px;overflow:hidden}
-.ad-slot-top{min-height:90px;margin:14px auto 0;max-width:1140px}
-.ad-slot-in-tool{min-height:250px;margin:18px 0}
-.ad-slot-below-result{min-height:250px;margin:18px 0}
-.ad-slot-sidebar{min-height:600px;position:sticky;top:84px}
-.ad-slot-social{min-height:90px;margin:20px auto;max-width:1140px}
+.ad-slot{border:0;background:transparent;min-height:0;padding:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.ad-slot-top{margin:14px auto 0;max-width:1140px}
+.ad-slot-in-tool{margin:0 0 20px}
+.ad-slot-below-result{margin:18px 0}
+.ad-slot-sidebar{margin:0 0 20px}
+.ad-slot-social{margin:20px auto;max-width:1140px}
+/* Phase 5.5: empty ad slots must never show as dashed boxes. The tools' own embedded styles also draw a dashed .ad-slot inside posts, so override those too. */
+.post-body .ft .ad-slot{border:0!important;background:transparent!important;min-height:0!important;padding:0!important;margin:0!important}
+/* Phase 5.5: hide the tool card's own H2 — it repeats the post H1 on every tool page. */
+.post-body .ft>h2:first-child{display:none}
+/* Phase 5.5: hide Blogger widget titles that duplicate our own headings (header Pages, footer Pages) and junk widgets. */
+.site-header h2.title,.site-header h3.title{display:none}
+.footer-pages h2.title,.footer-pages h3.title{display:none}
+.BlogArchive,#Archive1{display:none!important}
+#main>.widget:not(#Blog1){display:none}
+.attribution,.Attribution{display:none}
 .hero{background:linear-gradient(135deg,#0F172A 0%,#1E3A8A 70%,#2563EB 130%);color:#fff;padding:52px 0 46px}
 .hero h1{margin:0 0 12px;font-size:clamp(28px,4.6vw,44px);line-height:1.15;letter-spacing:-.025em;max-width:760px}
 .hero h1 .hl{color:#93C5FD}
@@ -59,6 +69,9 @@ img{max-width:100%;height:auto}
 .sidebar input[type="text"],.sidebar input[type="email"],.sidebar textarea{width:100%;min-height:46px;padding:10px 12px;font-size:16px;border:1px solid #CBD5E1;border-radius:9px;margin-bottom:10px;font-family:inherit}
 .sidebar input[type="submit"],.sidebar button{background:var(--accent);color:#fff;border:0;border-radius:9px;min-height:46px;padding:10px 18px;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
 .sidebar input[type="submit"]:hover,.sidebar button:hover{background:var(--accent-dark)}
+#BlogSearch1 form{display:flex;gap:8px;align-items:stretch}
+#BlogSearch1 input[type='text'],#BlogSearch1 input.gsc-input{flex:1;min-width:0;margin-bottom:0}
+#BlogSearch1 input[type='submit'],#BlogSearch1 button{flex:0 0 auto;margin-bottom:0;white-space:nowrap}
 .posts-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
 .post-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);display:flex;flex-direction:column}
 .post-card:hover{border-color:#BFDBFE}
@@ -104,7 +117,7 @@ img{max-width:100%;height:auto}
 .site-footer li{padding:5px 0}
 .footer-brand{font-size:20px;font-weight:800;color:#fff;margin-bottom:8px}
 .footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding:16px 0 22px;font-size:14px;color:#94A3B8}
-@media (max-width:920px){.layout{grid-template-columns:1fr}.sidebar{order:2}.footer-in{grid-template-columns:1fr}.ad-slot-sidebar{position:static;min-height:250px}}
+@media (max-width:920px){.layout{grid-template-columns:1fr}.sidebar{order:2}.footer-in{grid-template-columns:1fr}.ad-slot-sidebar{min-height:0}}
 @media (max-width:720px){body{font-size:16px}.nav-toggle{display:block}.main-nav{display:none;width:100%}.main-nav.open{display:block}.header-in{flex-wrap:wrap}.main-nav ul{flex-direction:column;padding-bottom:10px}.hero{padding:38px 0 34px}.posts-grid{grid-template-columns:1fr}.hero-search{flex-direction:column}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.site-header,.sidebar,.site-footer,.hero,.blog-pager,.ad-slot{display:none}.layout{grid-template-columns:1fr}}
@@ -198,8 +211,6 @@ img{max-width:100%;height:auto}
             </b:if>
             <h1><data:post.title/></h1>
             <div class='post-meta'>Updated <data:post.dateHeader/> &#183; FinTools Hub</div>
-            <!-- ADSTERRA_SLOT_2_IN_TOOL_300x250 -->
-            <div class='ad-slot ad-slot-in-tool' data-slot='ADSTERRA_SLOT_2_IN_TOOL_300x250'>Paste your Adsterra 300x250 code inside this div.</div>
             <div class='post-body'><data:post.body/></div>
             <!-- NOTE (Phase 2 fix): the native ad slot below the result was removed from this theme on purpose. It lives ONLY inside each tool's own result card (tools/*.html and the imported tool posts), so the native ad renders once, right below the calculation result, with zero double-load. Do not re-add a native slot div here. -->
             <section class='related-tools'>
@@ -227,21 +238,22 @@ img{max-width:100%;height:auto}
       <b:includable id='nextprev'>
         <nav class='blog-pager'>
           <b:if cond='data:newerPageUrl'><a expr:href='data:newerPageUrl'>&#8592; Newer tools</a></b:if>
-          <a expr:href='data:blog.homepageUrl'>All calculators</a>
           <b:if cond='data:olderPageUrl'><a expr:href='data:olderPageUrl'>Older tools &#8594;</a></b:if>
         </nav>
       </b:includable>
     </b:widget>
   </b:section>
   <aside class='sidebar'>
-    <!-- ADSTERRA_SLOT_4_SIDEBAR_STICKY_160x600 -->
-    <div class='ad-slot ad-slot-sidebar' data-slot='ADSTERRA_SLOT_4_SIDEBAR_STICKY_160x600'>Paste your Adsterra 160x600 sticky sidebar code inside this div.</div>
+    <!-- ADSTERRA_SLOT_2_IN_TOOL_300x250 (Phase 5.5: moved out of the article so the calculator sits above the fold; now beside the tool in the sidebar) -->
+    <div class='ad-slot ad-slot-in-tool' data-slot='ADSTERRA_SLOT_2_IN_TOOL_300x250'>Paste your Adsterra 300x250 code inside this div.</div>
     <b:section class='sidebar-widgets' id='sidebar' showaddelement='yes'>
       <b:widget id='BlogSearch1' locked='false' title='Search calculators' type='BlogSearch' version='2'/>
       <b:widget id='Label1' locked='false' title='Categories' type='Label' version='2'/>
       <b:widget id='PopularPosts1' locked='false' title='Popular calculators' type='PopularPosts' version='2'/>
       <b:widget id='ContactForm1' locked='false' title='Contact us' type='ContactForm' version='2'/>
     </b:section>
+    <!-- ADSTERRA_SLOT_4_SIDEBAR_STICKY_160x600 (Phase 5.5: last in the sidebar, no sticky positioning, so it never overlaps the search/popular widgets) -->
+    <div class='ad-slot ad-slot-sidebar' data-slot='ADSTERRA_SLOT_4_SIDEBAR_STICKY_160x600'>Paste your Adsterra 160x600 sticky sidebar code inside this div.</div>
   </aside>
 </main>
 <footer class='site-footer'>
@@ -251,7 +263,7 @@ img{max-width:100%;height:auto}
       <p>Free, private calculators for the US, UK, Canada and Australia. Formula shown with every result.</p>
     </div>
     <div>
-      <h3>Pages</h3>
+      <h3>Legal &amp; Info</h3>
       <b:section class='footer-pages' id='footer-pages' maxwidgets='1' showaddelement='no'>
         <b:widget id='PageList2' locked='true' title='Pages' type='PageList' version='2'/>
       </b:section>
@@ -284,6 +296,8 @@ img{max-width:100%;height:auto}
   });}
   var y=document.getElementById('year');
   if(y){y.textContent=new Date().getFullYear();}
+  /* Phase 5.5: force any http:// link to this blog onto https:// (footer Home link fix). */
+  document.querySelectorAll('a[href^="http://finmetrictools.blogspot.com"]').forEach(function(a){a.href=a.href.replace(/^http:/,'https:');});
   var s=document.getElementById('tool-search');
   if(s){s.addEventListener('input',function(){
     var q=s.value.toLowerCase();
