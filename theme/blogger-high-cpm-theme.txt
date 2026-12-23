@@ -120,6 +120,7 @@ img{max-width:100%;height:auto}
 .footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding:16px 0 22px;font-size:14px;color:#94A3B8}
 @media (max-width:920px){.layout{grid-template-columns:1fr}.sidebar{order:2}.footer-in{grid-template-columns:1fr}.ad-slot-sidebar{min-height:0}}
 @media (max-width:720px){body{font-size:16px}.nav-toggle{display:block}.main-nav{display:none;width:100%}.main-nav.open{display:block}.header-in{flex-wrap:wrap}.main-nav ul{flex-direction:column;padding-bottom:10px}.hero{padding:38px 0 34px}.posts-grid{grid-template-columns:1fr}.hero-search{flex-direction:column}}
+@media (max-width:560px){.post,.ft,.out{padding-left:12px!important;padding-right:12px!important}.ft .out{overflow-x:auto!important;-webkit-overflow-scrolling:touch}.ft .out table{font-size:13.5px!important}.ft .out th,.ft .out td{padding:7px 6px!important}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.site-header,.sidebar,.site-footer,.hero,.blog-pager,.ad-slot{display:none}.layout{grid-template-columns:1fr}}
 ]]></b:skin>
