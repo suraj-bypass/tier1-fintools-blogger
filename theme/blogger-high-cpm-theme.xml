@@ -7,7 +7,7 @@
 <title><data:blog.pageTitle/></title>
 <b:include data='blog' name='all-head-content'/>
 <meta content='#2563EB' name='theme-color'/>
-<meta content='Free US, UK, Canada and Australia money calculators: freelance rates, mortgages, subscriptions, compound interest and creator income. No sign-up, private in-browser calculations.' name='description'/>
+<b:if cond='data:view.description'><meta expr:content='data:view.description' name='description'/><b:else/><meta content='Free US, UK, Canada and Australia money calculators: freelance rates, mortgages, subscriptions, compound interest and creator income. No sign-up, private in-browser calculations.' name='description'/></b:if>
 <b:skin><![CDATA[
 /* FinTools Hub - Tier-1 high-CPM Blogger theme. Palette: #F8FAFC bg, #0F172A text, #2563EB accent. System fonts only, no external libraries. */
 :root{--bg:#F8FAFC;--ink:#0F172A;--muted:#475569;--line:#E2E8F0;--card:#FFFFFF;--accent:#2563EB;--accent-dark:#1D4ED8;--accent-soft:#EFF6FF;--radius:14px;--shadow:0 2px 10px rgba(15,23,42,.06),0 10px 30px rgba(15,23,42,.04)}
@@ -69,14 +69,15 @@ img{max-width:100%;height:auto}
 .sidebar input[type="text"],.sidebar input[type="email"],.sidebar textarea{width:100%;min-height:46px;padding:10px 12px;font-size:16px;border:1px solid #CBD5E1;border-radius:9px;margin-bottom:10px;font-family:inherit}
 .sidebar input[type="submit"],.sidebar button{background:var(--accent);color:#fff;border:0;border-radius:9px;min-height:46px;padding:10px 18px;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
 .sidebar input[type="submit"]:hover,.sidebar button:hover{background:var(--accent-dark)}
+.PopularPosts .item-snippet{display:none!important}
 #BlogSearch1 form{display:flex;gap:8px;align-items:stretch}
 #BlogSearch1 input[type='text'],#BlogSearch1 input.gsc-input{flex:1;min-width:0;margin-bottom:0}
 #BlogSearch1 input[type='submit'],#BlogSearch1 button{flex:0 0 auto;margin-bottom:0;white-space:nowrap}
 .posts-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
 .post-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);display:flex;flex-direction:column}
 .post-card:hover{border-color:#BFDBFE}
-.post-labels{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}
-.post-labels a{background:var(--accent-soft);color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+.post-labels{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.post-labels a{background:var(--accent-soft);color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;padding:5px 10px;border-radius:999px;margin-right:6px}
 .post-labels a:hover{background:var(--accent);color:#fff;text-decoration:none}
 .post-card h2{margin:0 0 10px;font-size:21px;line-height:1.3;letter-spacing:-.015em}
 .post-card h2 a{color:var(--ink)}
